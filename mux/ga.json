@@ -293,7 +293,6 @@
     "Black": "Black",
     "Blue": "Blue",
     "Bold": "Bold",
-    "Boot Modifications": "Boot Modifications",
     "Boot Resources": "Boot Resources",
     "Boot Time": "Boot Time",
     "Booted %s": "Booted %s",
@@ -925,7 +924,6 @@
     "Switched": "Switched",
     "System": "System",
     "System Information": "System Information",
-    "System Modifications": "System Modifications",
     "System Scripts": "System Scripts",
     "System Storage": "System Storage",
     "Systems": "Systems",
@@ -1203,7 +1201,6 @@
     "The colour preset used while this folder is open, chosen from your saved presets and the preinstalled ones.\n\nSave a preset in Custom Colours first to use it here. Global keeps your usual Custom Colours.": "The colour preset used while this folder is open, chosen from your saved presets and the preinstalled ones.\n\nSave a preset in Custom Colours first to use it here. Global keeps your usual Custom Colours.",
     "The gap in pixels between items in List.\n\nDefault uses the spacing the theme sets.": "The gap in pixels between items in List.\n\nDefault uses the spacing the theme sets.",
     "The number of Explore folders with their own layout or colours from Customise.\n\nPress A to remove them all, so every folder follows the Explore layout and your usual Custom Colours.": "The number of Explore folders with their own layout or colours from Customise.\n\nPress A to remove them all, so every folder follows the Explore layout and your usual Custom Colours.",
-    "Theme Adjustments": "Theme Adjustments",
     "Theme Default": "Theme Default",
     "This Folder": "This Folder",
     "This removes the layout and colours saved with Customise in every Explore folder.": "This removes the layout and colours saved with Customise in every Explore folder.",
@@ -1215,7 +1212,6 @@
     "Whether this folder keeps a layout of its own or follows the Explore layout.\n\nSet this to Explore Layout and save to remove the folder's own layout.": "Whether this folder keeps a layout of its own or follows the Explore layout.\n\nSet this to Explore Layout and save to remove the folder's own layout."
   },
   "muxapp": {
-    "Applications": "Feidhmchláir",
     "Applications install from archives through the Archive Manager.": "Suiteáiltear feidhmchláir ó chartlanna tríd an mBainisteoir Cartlainne.",
     "Archive Manager": "Bainisteoir Cartlainne",
     "Everything on your device that is not typically a game. Tools, utilities, ports and the odd bit of fun.\n\nPress A to launch one, and MENU to read what the highlighted application does.": "Everything on your device that is not typically a game. Tools, utilities, ports and the odd bit of fun.\n\nPress A to launch one, and MENU to read what the highlighted application does.",
@@ -1276,7 +1272,6 @@
     "Applications you have installed, such as PortMaster and its ports.\n\nThese can be installed again later, so include them only if you would rather not set them up from scratch.": "Feidhmchláir atá suiteáilte agat, amhail PortMaster agus a chalafoirt.\n\nIs féidir iad seo a shuiteáil arís níos déanaí, mar sin ná cuir san áireamh iad ach amháin mura mian leat iad a shocrú ón tús.",
     "Back Up Everything": "Cúltaca de Gach Rud",
     "Background Music": "Ceol Cúlra",
-    "Backup": "Cúltaca",
     "Backup Destination": "Ceann Scríbe Cúltaca",
     "Begins the backup using whatever you have selected above.\n\nThe finished backup is saved as a .muxbak file in the ARCHIVE folder, with a checksum manifest that is checked before it is restored from the Archive Manager.\n\nOn a full device this takes a while, so leave it to finish. Go make a nice cup of coffee!": "Begins the backup using whatever you have selected above.\n\nThe finished backup is saved as a .muxbak file in the ARCHIVE folder, with a checksum manifest that is checked before it is restored from the Archive Manager.\n\nOn a full device this takes a while, so leave it to finish. Go make a nice cup of coffee!",
     "Box art, preview images, descriptions, video previews, manuals etc. for your content.\n\nThis can be rebuilt from a catalogue download, so leave it out if you want a smaller archive.": "Ealaín bosca, íomhánna réamhamhairc, tuairiscí, réamhamhairc físe, lámhleabhair srl. do d’ábhar.\n\nIs féidir é seo a atógáil ó íoslódáil catalóige, mar sin fág ar lár é más mian leat cartlann níos lú.",
@@ -1342,7 +1337,6 @@
     "Your saved Wi-Fi networks and their details.\n\nSaves retyping passwords after a fresh install.": "Do líonraí Wi-Fi sábháilte agus a sonraí.\n\nSábhálann sé athchlóscríobh pasfhocal tar éis suiteáil úr."
   },
   "muxbtall": {
-    "Bluetooth": "Bluetooth",
     "Bluetooth is not available right now": "Bluetooth is not available right now",
     "Bluetooth is still starting, try again in a moment": "Bluetooth is still starting, try again in a moment",
     "Connect": "Ceangail",
@@ -1414,7 +1408,6 @@
   "muxcolfilter": {
     "Applies a colour filter to the content you selected, which shifts how colours are drawn on screen. Useful for matching the look of the original display.": "Cuireann sé scagaire datha i bhfeidhm ar an ábhar a roghnaigh tú, rud a athraíonn an chaoi a dtarraingítear dathanna ar an scáileán. Úsáideach chun cuma an taispeántais bhunaidh a mheaitseáil.",
     "Change the colour filter of your current selected content": "Athraigh an scagaire datha ar an ábhar atá roghnaithe agat faoi láthair",
-    "Colour Filter": "Scagaire Dathanna",
     "No Colour Filters Found...": "Níor aimsíodh aon scagairí datha..."
   },
   "muxcollect": {
@@ -1434,7 +1427,6 @@
     "Borders": "Borders",
     "Colour": "Colour",
     "Custom": "Custom",
-    "Custom Colours": "Custom Colours",
     "Dialogue Background": "Dialogue Background",
     "Dialogue Text": "Dialogue Text",
     "Every section is back to Theme": "Every section is back to Theme",
@@ -1493,10 +1485,8 @@
   "muxconfig": {
     "Apply a group of settings in one step, including ready-made accessibility profiles for easier reading and calmer movement.\n\nYou can also save your own settings as a profile to keep or share.": "Apply a group of settings in one step, including ready-made accessibility profiles for easier reading and calmer movement.\n\nYou can also save your own settings as a profile to keep or share.",
     "Backup": "Cúltaca",
-    "Configuration": "Cumraíocht",
     "Configuration gathers everything that changes how your device looks and behaves. Here you can adjust the interface, manage storage and networks, configure power and language, and back up your data.\n\nEach entry opens its own screen, and pressing MENU anywhere will show help for what you are looking at.": "Bailíonn cumraíocht gach rud a athraíonn cuma agus iompar do ghléis. Anseo is féidir leat an comhéadan a choigeartú, stóráil agus líonraí a bhainistiú, cumhacht agus teanga a chumrú, agus cúltaca de do shonraí a dhéanamh.\n\nOsclaíonn gach iontráil a scáileán féin, agus má bhrúnn tú MENU áit ar bith taispeánfar cabhair don rud atá á lorg agat.",
     "Connectivity": "Nascacht",
-    "Cores": "Croíleacáin",
     "Customisation": "Saincheapadh",
     "General": "Ginearálta",
     "How the frontend looks, what appears in the header and footer, and the way lists behave as you move through them.": "An chuma atá ar an tosaigh, cad a fheictear sa cheanntásc agus sa bhuntásc, agus an chaoi a n-iompraíonn liostaí agus tú ag bogadh trína chéile.",
@@ -1511,12 +1501,10 @@
     "The everyday settings, covering the clock, language, brightness, volume, audio output and where the device starts up.\n\nMost of what you will want to change is in here.": "Na socruithe laethúla, lena n-áirítear an clog, an teanga, an gile, an toirt, an t-aschur fuaime agus an áit a dtosaíonn an gléas.\n\nTá an chuid is mó de na rudaí is mian leat a athrú anseo.",
     "Themes, catalogue artwork, fonts, and anything else installed to change how MustardOS looks and sounds.\n\nContent options, backups and the advanced settings live here too.": "Téamaí, saothar ealaíne catalóige, clónna, agus aon rud eile atá suiteáilte chun cuma agus fuaim MustardOS a athrú.\n\nTá roghanna ábhair, cúltacaí agus na socruithe ardleibhéil anseo freisin.",
     "What is mounted where, how much room is left, and the tools for moving content between cards.\n\nCome here if content is not showing up or a card seems fuller than it should be.": "Cad atá suite cá háit, cé mhéad spáis atá fágtha, agus na huirlisí chun ábhar a bhogadh idir cártaí.\n\nTar anseo mura bhfuil ábhar le feiceáil nó má tá cuma níos iomláine ar chárta ná mar ba chóir dó a bheith.",
-    "Which emulator cores are installed, what each was built from, and whether a newer build has been published.\n\nRefresh to check, then pick a core to bring it up to date.": "Na croíleacáin insamhlóra atá suiteáilte, cad as ar tógadh gach ceann acu, agus an bhfuil leagan níos nuaí foilsithe.\n\nAthnuaigh chun seiceáil a dhéanamh, agus ansin roghnaigh croíleacán chun é a thabhairt cothrom le dáta.",
     "Wi-Fi, Bluetooth, web services, and what happens when you plug the device into a computer.\n\nStart here if you need to get online or talk to something else.": "Wi-Fi, Bluetooth, seirbhísí gréasáin, agus cad a tharlaíonn nuair a phlugálann tú an gléas isteach i ríomhaire.\n\nTosaigh anseo más gá duit dul ar líne nó labhairt le rud éigin eile."
   },
   "muxconnect": {
     "Bluetooth": "Bluetooth",
-    "Connectivity": "Nascacht",
     "Device Link": "Device Link",
     "Gathers everything to do with getting your device online or paired with other hardware, covering networks, Bluetooth, proxies and the services that run over them.": "Bailíonn sé gach rud a bhaineann le do ghléas a chur ar líne nó péireáil le crua-earraí eile, lena n-áirítear líonraí, Bluetooth, seachfhreastalaithe agus na seirbhísí a ritheann orthu.",
     "Join a Wi-Fi network, either by choosing one nearby or from a profile you have saved.": "Bí páirteach i líonra Wi-Fi, trí cheann in aice láimhe a roghnú nó ó phróifíl atá sábháilte agat.",
@@ -1602,26 +1590,7 @@
   "muxcontrol": {
     "Change the control scheme of your current selected content": "Athraigh an scéim rialaithe don ábhar atá roghnaithe agat faoi láthair",
     "Chooses the control scheme for the content you selected, which decides how the physical buttons map to that system's controller.": "Roghnaíonn sé seo an scéim rialaithe don ábhar a roghnaigh tú, rud a chinneann conas a mhapálann na cnaipí fisiciúla chuig rialtóir an chórais sin.",
-    "Control": "Rialú",
     "No Control Schemes Found...": "Níor aimsíodh aon Scéimeanna Rialaithe..."
-  },
-  "muxcore": {
-    "A newer build of this core has been published.": "Tá leagan níos nuaí den chroílár seo foilsithe.",
-    "Checking for updates": "Ag seiceáil le haghaidh nuashonruithe",
-    "Cores": "Croíleacáin",
-    "Could not check for updates": "Níorbh fhéidir seiceáil le haghaidh nuashonruithe",
-    "Could not download the core": "Níorbh fhéidir an croí-chomhpháirt a íoslódáil",
-    "Downloading core": "Croílár á íoslódáil",
-    "Every emulator core on the device and whether a newer build has been published.\n\nPress X to check, then pick a core to bring it up to date.": "Gach croíleacán aithriseora ar an bhfeiste agus an bhfuil leagan níos nuaí foilsithe.\n\nBrúigh X chun seiceáil a dhéanamh, ansin roghnaigh croíleacán chun é a thabhairt cothrom le dáta.",
-    "Installed": "Suiteáilte",
-    "No cores found": "Níor aimsíodh aon chroíleacáin",
-    "Not Installed": "Gan a bheith suiteáilte",
-    "Press X to check for updates first": "Brúigh X chun seiceáil le haghaidh nuashonruithe ar dtús",
-    "Reinstall": "Athshuiteáil",
-    "This core is not in the latest release": "Níl an croíleacán seo sa leagan is déanaí",
-    "This core is published but not installed.": "Tá an croíleacán seo foilsithe ach níl sé suiteáilte.",
-    "This core matches the published build.": "Meaitseálann an croíleacán seo leis an leagan tógála foilsithe.",
-    "Update": "Nuashonrú"
   },
   "muxcustom": {
     "Alternative Theme": "Téama Malartach",
@@ -1663,7 +1632,6 @@
     "Content Shuffle": "Meascán Ábhair",
     "Custom": "Custom",
     "Custom Colours": "Custom Colours",
-    "Customisation": "Saincheapadh",
     "Default": "Default",
     "Desktop": "Desktop",
     "Dock": "Dock",
@@ -1843,29 +1811,22 @@
     "Battery Used": "Ceallraí a Úsáideadh",
     "Battery at Boot": "Battery at Boot",
     "Battery at Shutdown": "Battery at Shutdown",
-    "Boot Resources": "Acmhainní Tosaithe",
     "Boot Time": "Am Tosaithe",
-    "Bootloader": "Lódálaí tosaithe",
     "Build": "Tógáil",
     "Cannot edit if network is active!": "Ní féidir eagarthóireacht a dhéanamh má tá an líonra gníomhach!",
     "Capacity": "Cumas",
     "Changing your device functions may cause unexpected behaviour or prevent the system from booting!": "D’fhéadfadh sé go mbeadh iompraíocht gan choinne mar thoradh ar fheidhmeanna do ghléis a athrú nó go gcuirfeadh sé cosc ar an gcóras tosaithe!",
     "Channel": "Cainéal",
     "Charger": "Luchtaire",
-    "Checking...": "Ag seiceáil...",
     "Cores": "Croíleacáin",
     "DNS": "DNS",
     "Day(s)": "Lá(ethanta)",
     "Design Capacity": "Cumas Dearaidh",
-    "Details": "Sonraí",
     "Device": "Gléas",
-    "Device Package": "Pacáiste Feiste",
-    "Device Tree": "Crann Feistí",
     "Device details exported": "Sonraí gléis onnmhairithe",
     "Display": "Taispeáin",
     "Error exporting device details": "Earráid easpórtáil sonraí gléis",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Gach rud atá ar eolas ag MustardOS faoin ngléas seo, grúpáilte i rannóga. Bogann Clé agus Deas eatarthu.",
-    "Frontend": "Ceann-deireadh",
     "Gateway": "Geata",
     "Governor": "Gobharnóir",
     "Graphics": "Grafaicí",
@@ -1890,22 +1851,17 @@
     "How much work the processor has had queued over the last one, five and fifteen minutes.": "Cé mhéad oibre atá curtha i scuaine ag an bpróiseálaí le nóiméad amháin, cúig nóiméad agus cúig nóiméad déag anuas.",
     "How strong the wireless signal is.": "Cé chomh láidir is atá an comhartha gan sreang.",
     "IP Address": "Seoladh IP",
-    "Initial Ramdisk": "Diosca RAM Tosaigh",
     "Kernel": "Eithne",
-    "Kernel Modules": "Modúil an Chroíleacáin",
     "Last Charged": "Muirearaithe Deiridh",
     "Load Average": "Meánluchtú",
     "MAC Address": "Seoladh MAC",
     "Memory": "Cuimhne",
     "Memory Cache Dropped": "Taisce Cuimhne Caillte",
     "Minute(s)": "Nóiméid",
-    "Modifications": "Mionathruithe",
     "Network": "Líonra",
     "Network Name": "Ainm an Líonra",
     "Power History": "Stair na Cumhachta",
     "Processor": "Próiseálaí",
-    "Release Metadata": "Meiteashonraí Eisiúna",
-    "Release Signature": "Síniú Scaoilte",
     "Renderer": "Renderer",
     "Runtime": "Am rith",
     "Saving Hostname": "Sábháil Ainm Óstach",
@@ -1917,7 +1873,6 @@
     "Status": "Stádas",
     "Swap": "Malartú",
     "System": "Córas",
-    "System Scripts": "Scripteanna Córais",
     "Tasks": "Tascanna",
     "Temperature": "Teocht",
     "The Linux kernel version. Select it to see the hostname.": "Leagan eithne Linux. Roghnaigh é chun an t-ainm óstach a fheiceáil.",
@@ -1959,18 +1914,7 @@
     "When the battery was last charged.": "Cathain a muirearaíodh an ceallraí go deireanach.",
     "When the device last started up.": "Cathain a thosaigh an gléas go deireanach.",
     "Whether a charger is currently connected.": "Cibé an bhfuil luchtaire ceangailte faoi láthair.",
-    "Whether the active device tree data matches the signed release manifest.": "Cé acu an bhfuil sonraí ghníomhacha an chrainn feiste ag teacht leis an bhfaisnéis eisiúna shínithe.",
     "Whether the battery is charging, discharging or full.": "Cibé an bhfuil an ceallraí ag muirearú, ag díluchtú nó lán.",
-    "Whether the bootloader matches the signed release manifest.": "Cé acu an bhfuil an lódálaí tosaithe ag teacht leis an bhfaisnéis eisiúna shínithe.",
-    "Whether the initial ramdisk matches the signed release manifest.": "Cé acu an ionann an ramdisk tosaigh agus an manifest eisiúna sínithe.",
-    "Whether the kernel matches the signed release manifest.": "Cé acu an bhfuil an eithne ag teacht leis an bhfaisnéis eisiúna shínithe.",
-    "Whether the remaining protected boot resources match the signed release manifest.": "Cé acu an bhfuil na hacmhainní tosaithe cosanta atá fágtha ag teacht leis an bhfaisnéis eisiúna shínithe.",
-    "Whether the shipped MustardOS frontend files are unchanged.": "Cé acu an bhfuil na comhaid chomhéadain MustardOS a seoladh gan athrú.",
-    "Whether the shipped MustardOS system scripts are unchanged.": "Cé acu an bhfuil nó nach bhfuil na scripteanna córais MustardOS a seoladh gan athrú.",
-    "Whether the shipped kernel modules are unchanged.": "Cé acu an bhfuil na modúil eithne a seoladh gan athrú.",
-    "Whether the signed release metadata is unchanged.": "Cé acu an bhfuil meiteashonraí na heisiúna sínithe gan athrú.",
-    "Whether this device's shipped configuration and support files are unchanged.": "Cibé acu an bhfuil nó nach bhfuil cumraíocht agus comhaid tacaíochta an ghléis seo, mar a seoladh é, gan athrú.",
-    "Whether this diagnostic manifest has a valid MustardOS release signature.": "Cé acu an bhfuil nó nach bhfuil síniú bailí eisiúna MustardOS ag an léiriú diagnóiseach seo.",
     "Your device details have been written to\n\n%s\n\nHandy to attach when reporting a problem.": "Scríobhadh sonraí do ghléis chuig\n\n%s\n\nÁisiúil le ceangal nuair a bhíonn fadhb á tuairisciú."
   },
   "muxdevice": {
@@ -1992,7 +1936,6 @@
     "Whether the light settings are offered.\n\nWorked out for you, and of no use on a device fitted without lights.": "An bhfuil na socruithe solais ar fáil?\n\nRinneadh é sin duit, agus níl aon úsáid leis ar fheiste gan soilse."
   },
   "muxdistemp": {
-    "Colour Temperature": "Teocht Dath",
     "Schedule": "Sceideal",
     "Sunrise Temperature": "Teocht na hÉirí Gréine",
     "Sunrise Time": "Am Éirí Gréine",
@@ -2053,7 +1996,6 @@
     "No Performance Levels Found...": "No Performance Levels Found...",
     "On this device: %u MHz": "On this device: %u MHz",
     "On this device: %u to %u MHz": "On this device: %u to %u MHz",
-    "Performance": "Performance",
     "Powersave": "Powersave",
     "Responsive": "Responsive",
     "Turbo": "Turbo",
@@ -2067,7 +2009,6 @@
     "Colour Space": "Spás Dath",
     "Controls what the device sends over HDMI, covering resolution, colour depth and range. Options here apply once a display is connected.": "Rialaíonn sé seo a sheolann an gléas thar HDMI, lena n-áirítear taifeach, doimhneacht datha agus raon. Tá feidhm ag na roghanna anseo nuair a bhíonn taispeáint ceangailte.",
     "Full": "Iomlán",
-    "HDMI Settings": "Socruithe HDMI",
     "How colour is encoded on the way out.\n\nRGB suits most TVs. Try the others only if the colours look plainly wrong.": "Conas a ionchódaítear dath ar an mbealach amach.\n\nOireann RGB don chuid is mó de theilifíseáin. Bain triail as na cinn eile ach amháin má tá cuma shoiléir ar na dathanna.",
     "How many shades of each colour are sent.\n\nHigher is smoother, though not every TV and cable will accept it.": "Cé mhéad scáth de gach dath a sheoltar.\n\nIs rianúla an dath níos airde, cé nach nglacfaidh gach teilifís agus cábla leis.",
     "Limited": "Teoranta",
@@ -2096,7 +2037,6 @@
     "Everything about the device itself, its battery and its network connection, grouped into sections.": "Gach rud faoin bhfeiste féin, a ceallraí agus a nasc líonra, grúpáilte i rannóga.",
     "How long you have played each item and how often, gathered from the activity tracker.": "Cá fhad a d’imir tú gach mír agus cé chomh minic, bailithe ón rianaitheoir gníomhaíochta.",
     "How much room is left on each mounted storage device.": "Cé mhéad spáis atá fágtha ar gach gléas stórála atá feistithe.",
-    "Information": "Eolas",
     "Input Tester": "Tástálaí Ionchurtha",
     "Reload Frontend": "Athlódáil an Tosaigh",
     "Reloading Frontend...": "Ag athlódáil an Tosaigh...",
@@ -2115,14 +2055,11 @@
     "Checks that every button and stick reports correctly, which is worth doing before you begin.": "Seiceálann sé go bhfuil gach cnaipe agus bata ag tuairisciú i gceart, rud is fiú a dhéanamh sula dtosaíonn tú.",
     "Choose how the primary storage should be prepared.": "Roghnaigh conas ba chóir an príomhstóráil a ullmhú.",
     "Clock": "Clog",
-    "Date and Time": "Dáta agus Am",
-    "Input Tester": "Tástálaí Ionchuir",
     "Install": "Suiteáil",
     "Installer": "Suiteálaí",
     "Language": "Teanga",
     "Prepares the storage and installs MustardOS.\n\nThis is the point of no return, so be sure anything you want off the card is already off it.": "Ullmhaíonn sé an stóráil agus suiteáileann sé MustardOS.\n\nSeo an pointe gan filleadh, mar sin déan cinnte go bhfuil aon rud is mian leat a bhaint den chárta cheana féin.",
     "Profile": "Profile",
-    "Profiles": "Profiles",
     "Select your preferred language\n\nTranslations supported by Weblate": "Roghnaigh do theanga is fearr leat\n\nAistriúcháin a dtacaítear leo ag Weblate",
     "Shutdown": "Múchadh",
     "Shuts the device down properly, so nothing is left half written to your card.": "Múchann sé an gléas i gceart, ionas nach bhfágtar aon rud leathscríofa ar do chárta.",
@@ -2154,7 +2091,6 @@
     "Content Search": "Cuardach Ábhair",
     "Content Shader": "Scáthadóir Ábhair",
     "Content Tag": "Clib Ábhair",
-    "Cores": "Cores",
     "Custom Catalogue": "Catalóg Saincheaptha",
     "Custom RetroArch Configs": "Cumraíochtaí Saincheaptha RetroArch",
     "Custom Themes": "Téamaí Saincheaptha",
@@ -2226,7 +2162,6 @@
     "Whether the colour filter can be changed.": "An féidir an scagaire datha a athrú.",
     "Whether the content options screen can be opened at all.": "An féidir an scáileán roghanna ábhair a oscailt ar chor ar bith.",
     "Whether the control scheme can be changed for content.": "An féidir an scéim rialaithe a athrú le haghaidh ábhair.",
-    "Whether the core manager can be opened to add or remove cores.": "Whether the core manager can be opened to add or remove cores.",
     "Whether the customisation screen can be opened, covering themes, artwork and sound.": "An féidir an scáileán saincheaptha a oscailt, lena n-áirítear téamaí, saothar ealaíne agus fuaim.",
     "Whether the date and time can be changed.": "An féidir an dáta agus an t-am a athrú.",
     "Whether the device buttons can be remapped.": "Whether the device buttons can be remapped.",
@@ -2262,7 +2197,6 @@
     "Chooses the language used throughout the interface. Additional languages can be downloaded, and the change applies as soon as it is selected.": "Roghnaíonn sé seo an teanga a úsáidtear ar fud an chomhéadain. Is féidir teangacha breise a íoslódáil, agus cuirtear an t-athrú i bhfeidhm a luaithe a roghnaítear é.",
     "Downloading Language Updates": "Nuashonruithe Teanga á n-íoslódáil",
     "Error Retrieving Language Data": "Earráid agus Sonraí Teanga á nAisghabháil",
-    "Language": "Teanga",
     "No Languages Found...": "Níor aimsíodh aon teangacha...",
     "Saving Language": "Teanga a Shábháil",
     "Select your preferred language": "Roghnaigh an teanga is fearr leat"
@@ -2390,7 +2324,6 @@
     "Connect two handheld devices with a network adapter cable, or a USB-C cable, and they will find each other on their own for playing together.\n\nThis is not for moving files from a computer. For that, use USB Function or the Web Dashboard.": "Connect two handheld devices with a network adapter cable, or a USB-C cable, and they will find each other on their own for playing together.\n\nThis is not for moving files from a computer. For that, use USB Function or the Web Dashboard.",
     "Connected": "Ceangailte",
     "Connection": "Ceangal",
-    "Device Link": "Device Link",
     "Link two devices with a USB-C data cable instead of network adapters.\n\nEnable it on both devices, then connect the charging port of one device to the other USB-C port of the second device. The second device powers the link and charges the first, so connect a charger to its own charging port for longer sessions.\n\nWhile it is enabled, USB Function is paused, and it returns when this is disabled.": "Link two devices with a USB-C data cable instead of network adapters.\n\nEnable it on both devices, then connect the charging port of one device to the other USB-C port of the second device. The second device powers the link and charges the first, so connect a charger to its own charging port for longer sessions.\n\nWhile it is enabled, USB Function is paused, and it returns when this is disabled.",
     "Looking For Other Device": "Ag Lorg Gléas Eile",
     "No Supported Adapter Found": "Níor aimsíodh aon oiriúntóir tacaithe",
@@ -2412,7 +2345,6 @@
   },
   "muxlogo": {
     "Add images to the MUOS/logo folder on your current storage to choose from them here.": "Cuir íomhánna leis an bhfillteán MUOS/lógó ar do stóráil reatha le roghnú astu anseo.",
-    "Boot Logo": "Lógó Buataisí",
     "Boot Logo Size": "Méid Lógó an Bhuatais",
     "Centre Crop": "Barr Lárnach",
     "Choose how this image should fill the screen.": "Roghnaigh conas ba chóir don íomhá seo an scáileán a líonadh.",
@@ -2572,8 +2504,7 @@
     "Year": "Year"
   },
   "muxmenuadjust": {
-    "How the Main Menu looks and the order of its items, on any theme.": "How the Main Menu looks and the order of its items, on any theme.",
-    "Main Menu": "Main Menu"
+    "How the Main Menu looks and the order of its items, on any theme.": "How the Main Menu looks and the order of its items, on any theme."
   },
   "muxnetadv": {
     "Adjusts how many retries the network connection script goes through before giving up": "Coigeartaíonn sé cé mhéad iarracht a dhéanann an script nasc líonra sula dtugann sé suas",
@@ -2594,7 +2525,6 @@
     "Module Compatibility": "Comhoiriúnacht Modúl",
     "Module Retry": "Ath-thriail an Mhodúil",
     "Module Wait Timer": "Amadóir Feithimh Modúil",
-    "Network Settings": "Socruithe Líonra",
     "Overrides the DNS server for all connections (both DHCP and Static)\n\nDefault uses whatever DNS the profile or DHCP provides": "Sáraíonn sé an freastalaí DNS do gach nasc (DHCP agus Statach araon)\n\nÚsáideann an réamhshocrú cibé DNS a sholáthraíonn an phróifíl nó DHCP",
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Tosaigh Líonra ar Tosaithe",
@@ -2642,7 +2572,6 @@
     "Priority": "Tosaíocht",
     "Profile Name": "Ainm Próifíle",
     "Profiles": "Próifílí",
-    "Shows whether the Internet is currently available.": "Léiríonn sé cé acu an bhfuil an tIdirlíon ar fáil faoi láthair nó nach bhfuil.",
     "Sign-in Required": "Teastaíonn logáil isteach",
     "Static": "Statach",
     "Subnet CIDR": "Fo-líonra CIDR",
@@ -2671,7 +2600,6 @@
     "No proxy server configured": "Níl aon fhreastalaí seachfhreastalaí cumraithe",
     "Proxy Enabled": "Cumasaithe Seachfhreastalaí",
     "Proxy Server": "Freastalaí Seachfhreastalaí",
-    "Proxy Settings": "Socruithe Seachfhreastalaí",
     "Proxy Type": "Cineál Seachfhreastalaí",
     "Proxy reachable": "Seachfhreastalaí inrochtana",
     "Proxy settings saved": "Socruithe seachfhreastalaí sábháilte",
@@ -2700,7 +2628,6 @@
     "Manual": "Lámhleabhar",
     "No Saved Networks Found": "Níor aimsíodh aon líonraí sábháilte",
     "Scan for a nearby network and enter its password to save a profile.": "Déan scanadh le haghaidh líonra in aice láimhe agus cuir isteach a phasfhocal chun próifíl a shábháil.",
-    "Wi-Fi Network": "Líonra Wi-Fi",
     "Wired Ethernet Connection": "Wired Ethernet Connection"
   },
   "muxoption": {
@@ -2807,7 +2734,6 @@
     "Low Battery Scale": "Scála Ceallraí Íseal",
     "Low Battery Transparency": "Trédhearcacht Íseal-Cheallraí",
     "None": "Dada",
-    "Overlay Options": "Roghanna Forleagan",
     "Places an image over the screen while content runs, which suits handheld shaders and bezels. Choose the overlay and how strongly it shows.": "Cuireann sé íomhá os cionn an scáileáin agus an t-ábhar ag rith, rud a oireann do scáthaitheoirí láimhe agus do bezels. Roghnaigh an forleagan agus cé chomh láidir is a thaispeántar é.",
     "Scale": "Scála",
     "Stretch": "Síneadh",
@@ -2837,7 +2763,6 @@
     "Code must be exactly 6 characters": "Code must be exactly 6 characters",
     "Launch Code": "Cód Lainseáil",
     "Launch Message": "Teachtaireacht Lainseáil",
-    "Passcode Settings": "Socruithe Paschóid",
     "Passcode saved": "Paschód sábháilte",
     "Safety Code": "Cód Sábháilteachta",
     "Sets the passcode and chooses which actions ask for it, covering start-up, launching content and changing settings. The code is a sequence of D-pad directions rather than numbers.": "Socraíonn sé an paschód agus roghnaíonn sé na gníomhartha a iarrtar air, lena n-áirítear tosaithe, ábhar a sheoladh agus socruithe a athrú. Is sraith treoracha D-pad seachas uimhreacha an cód.",
@@ -2921,7 +2846,6 @@
     "Mute on Display Timeout": "Balbhaigh ar Am Teorann Taispeána",
     "Mystify": "Mistéireach",
     "Pixel Moss": "Pixel Moss",
-    "Power": "Cumhacht",
     "Pulse Grid": "Eangach Pulse",
     "Screensaver Speed": "Luas an Sábhálaí Scáileáin",
     "Screensaver Type": "Cineál Sábhálaí Scáileáin",
@@ -2967,7 +2891,6 @@
     "Profile name": "Profile name",
     "Profile removed": "Profile removed",
     "Profile saved": "Profile saved",
-    "Profiles": "Profiles",
     "Profiles gather many settings into one choice. Apply a ready-made accessibility profile, a profile that came with your device, or one you have saved yourself.": "Profiles gather many settings into one choice. Apply a ready-made accessibility profile, a profile that came with your device, or one you have saved yourself.",
     "Puts back the settings you had before the last profile was applied. Choosing it again swaps back.": "Puts back the settings you had before the last profile was applied. Choosing it again swaps back.",
     "Reduced": "Reduced",
@@ -2985,7 +2908,6 @@
     "Uses plain, strongly contrasting colours whatever theme is active, so text stands clearly apart from what is behind it.": "Uses plain, strongly contrasting colours whatever theme is active, so text stands clearly apart from what is behind it."
   },
   "muxraopt": {
-    "Threaded Video": "Físeán Snáithithe",
     "Until RetroArch sorts their issue out with the threaded video option, you can toggle it here instead\n\nThis also may turn into a larger set of options in the future!": "Go dtí go réiteoidh RetroArch a gceist leis an rogha físe snáithithe, is féidir leat é a athrú anseo ina ionad.\n\nD’fhéadfadh sé seo a bheith ina shraith roghanna níos mó amach anseo freisin!"
   },
   "muxreader": {
@@ -3071,7 +2993,6 @@
     "Already In Use": "In Úsáid Cheana Féin",
     "Controller": "Rialaitheoir",
     "Core Controls Required": "Rialuithe Croí Riachtanacha",
-    "Input Remap": "Athmhapáil Ionchuir",
     "Mapping Saved": "Mapáil Sábháilte",
     "Modern": "Nua-Aimseartha",
     "No Controller Detected": "Níor braitheadh aon Rialaitheoir",
@@ -4017,7 +3938,6 @@
     "Mode": "Mód",
     "Off": "As",
     "One of the lighting zones your device has, such as the left stick, the middle strip or a shoulder button.\n\nSelect it to open its own colour and brightness screen.": "Ceann de na criosanna soilsithe atá ag do ghléas, amhail an bata clé, an stiall lár nó cnaipe gualainne.\n\nRoghnaigh é chun a scáileán datha agus gile féin a oscailt.",
-    "RGB Lights": "Soilse RGB",
     "Reset every zone and restore original brightness?": "Athshocraigh gach crios agus an gile bhunaidh a athbhunú?",
     "Right Stick": "Bata Deas",
     "Right Stick (Arc Left)": "Bata Deas (Arc Clé)",
@@ -4043,7 +3963,6 @@
     "Custom Format": "Formáid Saincheaptha",
     "DD/MM 12 Hour": "LL/MM 12 Uair an Chloig",
     "DD/MM 24 Hour": "LL/MM 24 Uair an Chloig",
-    "Date and Time": "Dáta agus Am",
     "Day": "Lá",
     "Hour": "Uair",
     "How the clock is written in the header.\n\nChoose a 12 or 24 hour clock, with the date shown day first or month first, or pick Custom to write your own.": "Conas a scríobhtar an clog sa cheanntásc.\n\nRoghnaigh clog 12 nó 24 uair an chloig, agus an dáta le feiceáil ar dtús leis an lá nó leis an mí ar dtús, nó roghnaigh Saincheap chun do cheann féin a scríobh.",
@@ -4203,13 +4122,11 @@
   "muxshader": {
     "Applies a shader to the content you selected, which changes how it is drawn without altering the content itself. Shaders suit recreating the look of the original hardware.": "Cuireann sé scáthlán i bhfeidhm ar an ábhar a roghnaigh tú, rud a athraíonn an chaoi a dtarraingítear é gan an t-ábhar féin a athrú. Oireann scáthlánna chun cuma na crua-earraí bunaidh a athchruthú.",
     "Change the shader of your current selected content": "Athraigh scáthlán an ábhair atá roghnaithe agat faoi láthair",
-    "No Shaders Found...": "Níor aimsíodh aon scáthóirí...",
-    "Shaders": "Scáthadóirí"
+    "No Shaders Found...": "Níor aimsíodh aon scáthóirí..."
   },
   "muxshot": {
     "Lists the screenshots taken on this device, newest first. Select one to view it full size, or remove any you no longer want. New screenshots appear here whenever you use the screenshot hotkey while content is running.": "Liostaítear na scáileáin a tógadh ar an ngléas seo, an ceann is nuaí ar dtús. Roghnaigh ceann amháin chun é a fheiceáil i méid iomlán, nó bain aon cheann nach dteastaíonn uait a thuilleadh. Feictear scáileáin nua anseo aon uair a úsáideann tú an eochair the chun an scáileáin a úsáid agus ábhar ag rith.",
     "No Screenshots Found": "Níor aimsíodh aon seatanna scáileáin",
-    "Screenshots": "Seat Scáileáin",
     "Screenshots are saved here when you use the screenshot hotkey while content is running.": "Sábháiltear scáileáin anseo nuair a úsáideann tú an eochair the do scáileáin agus ábhar ag rith.",
     "View your current screenshots": "Féach ar do seatanna scáileáin reatha"
   },
@@ -4234,7 +4151,6 @@
     "Set Explore sorting level for Default items (100 top of list 1 bottom of list)": "Set Explore sorting level for Default items (100 top of list 1 bottom of list)",
     "Set Explore sorting level for History items (100 top of list 1 bottom of list)": "Set Explore sorting level for History items (100 top of list 1 bottom of list)",
     "Set Explore sorting level for items tagged as %s (100 top of list 1 bottom of list)": "Set Explore sorting level for items tagged as %s (100 top of list 1 bottom of list)",
-    "Tag Sort Priority": "Tosaíocht Sórtála Clibeanna",
     "Translated": "Aistrithe"
   },
   "muxsoundfont": {
@@ -4244,8 +4160,7 @@
     "Loading Preview": "Réamhamharc á luchtú",
     "No Soundfonts Found...": "Níor aimsíodh aon chlónna fuaime...",
     "Preview": "Réamhamharc",
-    "Select your preferred soundfont for MIDI music": "Roghnaigh do chló fuaime is fearr leat le haghaidh ceoil MIDI",
-    "Soundfont": "Clón Fuaime"
+    "Select your preferred soundfont for MIDI music": "Roghnaigh do chló fuaime is fearr leat le haghaidh ceoil MIDI"
   },
   "muxspace": {
     "%s is the console's built-in storage, and its %d partitions look like the system it shipped with.\n\nPreparing it wipes all %.2f GB and the original system with it. MustardOS is not responsible for restoring that, and putting it back needs a computer and separate tools!": "Is é %s an stóráil ionsuite sa chonsól, agus tá cuma an chórais bhunaidh ar a chuid deighiltí (%d ar líon).\n\nMá ullmhaítear é, scriosfar an toilleadh iomlán (%.2f GB) agus an córas bunaidh araon. Níl MustardOS freagrach as an gcóras sin a chur ar ais; teastaíonn ríomhaire agus uirlisí ar leith chun é a athshuiteáil!",
@@ -4278,7 +4193,6 @@
     "Quality Check": "Seiceáil Cáilíochta",
     "Reports how much room is used and free on each storage device attached to your system, so you can see at a glance where content is going.": "Tuairiscíonn sé cé mhéad spáis atá in úsáid agus saor ar gach gléas stórála atá ceangailte le do chóras, ionas gur féidir leat a fheiceáil go tapa cá bhfuil an t-ábhar ag dul.",
     "Secondary Storage": "Stóráil Thánaisteach",
-    "Storage Space": "Spás Stórála",
     "Suspected Fake": "Bréige Amhrasta",
     "Suspicious": "Amhrasach",
     "System Storage": "Stóráil Córais",
@@ -4346,7 +4260,6 @@
     "Saves and Activity": "Saves and Activity",
     "Screenshots": "Seatanna scáileáin",
     "Settings Profiles": "Settings Profiles",
-    "Storage": "Stóráil",
     "Sync Everything": "Sioncrónaigh Gach Rud",
     "System": "Córas",
     "System BIOS": "Córas BIOS",
@@ -4375,8 +4288,7 @@
     "No Tags Found...": "Níor aimsíodh aon chlibeanna...",
     "Nothing Tagged...": "Dada tagáilte...",
     "Show only the content carrying the tag you pick, or choose None to show everything again": "Taispeáin an t-ábhar a bhfuil an clib a roghnaigh tú air amháin, nó roghnaigh Gan Aon Rud chun gach rud a thaispeáint arís",
-    "TAG SORT": "SÓRTÁIL CLIBEANN",
-    "Tag": "Clib"
+    "TAG SORT": "SÓRTÁIL CLIBEANN"
   },
   "muxtask": {
     "No Tasks Found": "Níor aimsíodh tascanna ar bith",
@@ -4424,7 +4336,6 @@
     "Yellow": "Yellow"
   },
   "muxtester": {
-    "Input Tester": "Tástálaí Ionchuir",
     "Press DOWN + A to finish testing": "Brúigh SÍOS + A chun an tástáil a chríochnú",
     "Press DOWN + B to finish testing": "Brúigh SÍOS + B chun an tástáil a chríochnú"
   },
@@ -4434,7 +4345,6 @@
     "Lists the themes installed on your device. Select one to apply it and the interface changes immediately, covering colours, fonts, glyphs and wallpapers. Themes are installed from archives through the Archive Manager.": "Liostaíonn sé na téamaí atá suiteáilte ar do ghléas. Roghnaigh ceann amháin le cur i bhfeidhm agus athraíonn an comhéadan láithreach, lena n-áirítear dathanna, clónna, glifí agus páipéir balla. Suiteáiltear téamaí ó chartlanna tríd an mBainisteoir Cartlainne.",
     "No Themes Installed...": "Gan Téamaí Suiteáilte...",
     "Theme Download": "Íoslódáil Téama",
-    "Theme Picker": "Roghnóir Téama",
     "Themes install from archives through the Archive Manager.": "Suiteáiltear téamaí ó chartlanna tríd an mBainisteoir Cartlainne.",
     "There are no attributed credits!": "Níl aon chreidmheasanna curtha i leith ann!",
     "This theme is protected from deletion!": "Tá an téama seo cosanta ó scriosadh!"
@@ -4493,20 +4403,17 @@
     "Theme Options": "Roghanna Téama"
   },
   "muxthird": {
-    "Every third party library this release is built with, listed alphabetically with its version.": "Gach leabharlann tríú páirtí a bhfuil an scaoileadh seo tógtha léi, liostaithe in ord aibítre lena leagan.",
-    "Third Party": "Tríú Páirtí"
+    "Every third party library this release is built with, listed alphabetically with its version.": "Gach leabharlann tríú páirtí a bhfuil an scaoileadh seo tógtha léi, liostaithe in ord aibítre lena leagan."
   },
   "muxtimezone": {
     "Chooses the timezone your clock follows, listed by region and city. Pick your region first, then the closest city to you.": "Roghnaíonn sé seo an crios ama a leanann do chlog, liostaithe de réir réigiúin agus cathrach. Roghnaigh do réigiún ar dtús, agus ansin an chathair is gaire duit.",
     "No Timezones Found...": "Níor aimsíodh aon chriosanna ama...",
     "Saving Timezone": "Crios Ama á Shábháil",
-    "Select your preferred timezone": "Roghnaigh an crios ama is fearr leat",
-    "Timezone": "Crios ama"
+    "Select your preferred timezone": "Roghnaigh an crios ama is fearr leat"
   },
   "muxtweakadv": {
     "Activity Tracker": "Rianaitheoir Gníomhaíochta",
     "Additional Cores": "Additional Cores",
-    "Advanced": "Ardleibhéil",
     "Android Debug Bridge": "Droichead Dífhabhtaithe Android",
     "Applies community tested Pickles settings and core options to games known to need them, such as a core option that stops a game showing a black screen.\n\nGames are matched by their RetroAchievements hash, and the list is refreshed from the MustardOS extra repository when a network is available. Anything you change yourself always takes priority.": "Applies community tested Pickles settings and core options to games known to need them, such as a core option that stops a game showing a black screen.\n\nGames are matched by their RetroAchievements hash, and the list is refreshed from the MustardOS extra repository when a network is available. Anything you change yourself always takes priority.",
     "Audio": "Fuaim",
@@ -4549,7 +4456,6 @@
     "Input": "Ionchur",
     "L Stick Only": "Bata L Amháin",
     "L/R Stick": "Bata Clé/Deas",
-    "LED During Play": "LED Le linn Súgartha",
     "Lets the audio hardware power down when nothing is playing, which saves a little battery.\n\nThe cost is that the first moment of sound after a quiet spell can be clipped. Turn it off if you keep losing the start of sounds.": "Ligeann sé don chrua-earraí fuaime múchadh nuair nach bhfuil aon rud ag seinm, rud a shábhálann beagán ceallraí.\n\nIs é an costas ná gur féidir an chéad nóiméad den fhuaim tar éis geasa ciúine a ghearradh. Múch é má chailleann tú tús na bhfuaimeanna i gcónaí.",
     "Lets the device shut itself down if it gets too hot.\n\nThis is a safety net rather than something you will meet in ordinary use. Leave it on, as turning it off means nothing will step in if the device runs hot.": "Ligeann sé don fheiste é féin a mhúchadh má théann sé ró-the.\n\nIs líontán sábháilteachta é seo seachas rud a chasfaidh tú air i ngnáthúsáid. Fág ar siúl é, mar má mhúchtar é ní chuirfidh aon rud isteach ar an bhfeiste má théann sé ró-the.",
     "Lets the display power down properly when the device sleeps rather than simply going dark.\n\nIt saves a little battery, but some screens come back with flicker or no picture at all. If yours misbehaves after a sleep, turn this off.": "Ligeann sé don taispeáint múchadh i gceart nuair a bhíonn an gléas ina chodladh seachas dul dorcha.\n\nSábhálann sé beagán ceallraí, ach bíonn roinnt scáileáin ag filleadh le glioscarnach nó gan aon phictiúr ar chor ar bith. Mura n-iompraíonn do cheann féin i gceart tar éis codlata, múch é seo.",
@@ -4618,7 +4524,6 @@
     "When the device resumes content at boot, holds it back until the device has joined a network.\n\nOnly worth having on if you rely on achievements, netplay or other online features the moment content opens. It adds a wait to every resume, so leave it off otherwise.": "When the device resumes content at boot, holds it back until the device has joined a network.\n\nOnly worth having on if you rely on achievements, netplay or other online features the moment content opens. It adds a wait to every resume, so leave it off otherwise.",
     "Whether closing the lid puts the device to sleep, on the devices that have one.\n\nTurn it off if you would rather the lid did nothing at all.": "An gcuireann dúnadh an chlúdaigh an gléas ina chodladh, ar na gléasanna a bhfuil ceann acu.\n\nMúch é más fearr leat nach ndéanfadh an clúdach aon rud ar chor ar bith.",
     "Whether the device gives a short buzz when it starts up, goes to sleep and shuts down.\n\nThis covers those three moments only. Content manages its own rumble separately.": "Cibé acu an dtugann an gléas torann gearr nuair a thosaíonn sé, nuair a théann sé a chodladh agus nuair a mhúchtar síos é.\n\nNa trí nóiméad sin amháin atá i gceist leis seo. Bainistíonn an t-ábhar a thorann féin ar leithligh.",
-    "Whether the power light stays lit while content is loading.\n\nPurely cosmetic, and worth turning off if you would rather the light did not flash about while you are playing in the dark.": "An bhfanann an solas cumhachta lasta agus an t-ábhar á luchtú?\n\nNíl ann ach cosmaideacht, agus is fiú é a mhúchadh mura mbeadh an solas ag splancadh thart agus tú ag imirt sa dorchadas.",
     "Which controls move you around the menus, the DPAD, the sticks, or both together.\n\nSet it to whichever you find yourself reaching for. On devices without sticks there is nothing here to change.": "Cé na rialuithe a bhogann tú timpeall na roghchlár, an DPAD, na bataí, nó an dá rud le chéile?\n\nSocraigh é go cibé acu a shroicheann tú féin. Ar ghléasanna gan bhataí níl aon rud anseo le hathrú.",
     "Which partition on a connected USB drive the device should mount.\n\nAlmost every drive is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "Cén deighilt ar thiomántán USB ceangailte ba chóir don fheiste a fheistiú?\n\nTá beagnach gach tiomántán socraithe le deighilt aonair, mar sin fanann sé seo ag 1 mura bhfuil níos mó cruthaithe agat d'aon ghnó.",
     "Which partition on your second card the device should mount.\n\nAlmost every card is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "Cén deighilt ar do dhara cárta ba chóir don fheiste a fheistiú?\n\nTá beagnach gach cárta socraithe le deighilt aonair, mar sin fanann sé seo ag 1 mura bhfuil níos mó cruthaithe agat d'aon ghnó.",
@@ -4642,7 +4547,6 @@
     "Device Volume": "Imleabhar na Gléas",
     "Display Resolution": "Display Resolution",
     "Explore": "Explore",
-    "General": "Ginearálta",
     "HDMI Output": "Aschur HDMI",
     "Headphones": "Headphones",
     "History": "Stair",
@@ -4818,8 +4722,7 @@
     "No network address yet": "Gan seoladh líonra go fóill",
     "Scan the QR code or enter either address in a browser. The device code changes every thirty seconds and is required before the Web Dashboard can upload or delete anything.": "Scan the QR code or enter either address in a browser. The device code changes every thirty seconds and is required before the Web Dashboard can upload or delete anything.",
     "The device code could not be read.": "Níorbh fhéidir cód na feiste a léamh.",
-    "Turn the Web Dashboard on to use a code.": "Cuir an Deais Ghréasáin ar siúl chun cód a úsáid.",
-    "Web Dashboard Code": "Cód an Deais Ghréasáin"
+    "Turn the Web Dashboard on to use a code.": "Cuir an Deais Ghréasáin ar siúl chun cód a úsáid."
   },
   "muxwebserv": {
     "A home page in the browser showing what the device is doing, with activity, system information, remote viewing, playback controls, and device tools.\n\nSelect this to open its settings.": "A home page in the browser showing what the device is doing, with activity, system information, remote viewing, playback controls, and device tools.\n\nSelect this to open its settings.",
@@ -4865,7 +4768,6 @@
     "Virtual Terminal": "Teirminéal Fíorúil",
     "Web Dashboard": "Deais Ghréasáin",
     "Web Port": "Port Gréasáin",
-    "Web Services": "Seirbhísí Gréasáin",
     "Whether Remote View protects what is on the screen.\n\nEnabled, Remote View needs the code from Web Dashboard Code and never captures private screens such as Web Dashboard Code, passcodes and passwords. Disabled, anyone on your network can open Remote View without unlocking and every screen is captured, including the Web Dashboard Code, which lets them unlock the dashboard too.": "Whether Remote View protects what is on the screen.\n\nEnabled, Remote View needs the code from Web Dashboard Code and never captures private screens such as Web Dashboard Code, passcodes and passwords. Disabled, anyone on your network can open Remote View without unlocking and every screen is captured, including the Web Dashboard Code, which lets them unlock the dashboard too.",
     "Whether Remote View shows buttons, volume and brightness controls that work the device from the browser. Enabled with Sticks also adds the analogue sticks, on devices that have them, and lets a game controller connected to the browser move them.\n\nThey need Authentication and the code from Web Dashboard Code, because anyone using them can do anything you can do with the device in your hands. With Authentication and Remote View Privacy both disabled, they are open to anyone on your network, but only while Remote View is set to Live.": "Whether Remote View shows buttons, volume and brightness controls that work the device from the browser. Enabled with Sticks also adds the analogue sticks, on devices that have them, and lets a game controller connected to the browser move them.\n\nThey need Authentication and the code from Web Dashboard Code, because anyone using them can do anything you can do with the device in your hands. With Authentication and Remote View Privacy both disabled, they are open to anyone on your network, but only while Remote View is set to Live.",
     "Whether changes made through the Web Dashboard need a code.\n\nDisabled, anyone on your network can manage files, save from Editors and Tools, change History and Collections, and control Wasabi and Pickles without a code. Enabled, changes require the code from Web Dashboard Code.": "Whether changes made through the Web Dashboard need a code.\n\nDisabled, anyone on your network can manage files, save from Editors and Tools, change History and Collections, and control Wasabi and Pickles without a code. Enabled, changes require the code from Web Dashboard Code.",

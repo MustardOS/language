@@ -293,7 +293,6 @@
     "Black": "Black",
     "Blue": "Blue",
     "Bold": "Bold",
-    "Boot Modifications": "Modifications du démarrage",
     "Boot Resources": "Ressource de démarrages",
     "Boot Time": "Durée de démarrage",
     "Booted %s": "Démarré %s",
@@ -925,7 +924,6 @@
     "Switched": "Basculé",
     "System": "Système",
     "System Information": "Infos système",
-    "System Modifications": "Modifications du système",
     "System Scripts": "Scripts système",
     "System Storage": "Stockage système",
     "Systems": "Systèmes",
@@ -1203,7 +1201,6 @@
     "The colour preset used while this folder is open, chosen from your saved presets and the preinstalled ones.\n\nSave a preset in Custom Colours first to use it here. Global keeps your usual Custom Colours.": "The colour preset used while this folder is open, chosen from your saved presets and the preinstalled ones.\n\nSave a preset in Custom Colours first to use it here. Global keeps your usual Custom Colours.",
     "The gap in pixels between items in List.\n\nDefault uses the spacing the theme sets.": "The gap in pixels between items in List.\n\nDefault uses the spacing the theme sets.",
     "The number of Explore folders with their own layout or colours from Customise.\n\nPress A to remove them all, so every folder follows the Explore layout and your usual Custom Colours.": "The number of Explore folders with their own layout or colours from Customise.\n\nPress A to remove them all, so every folder follows the Explore layout and your usual Custom Colours.",
-    "Theme Adjustments": "Theme Adjustments",
     "Theme Default": "Theme Default",
     "This Folder": "This Folder",
     "This removes the layout and colours saved with Customise in every Explore folder.": "This removes the layout and colours saved with Customise in every Explore folder.",
@@ -1215,7 +1212,6 @@
     "Whether this folder keeps a layout of its own or follows the Explore layout.\n\nSet this to Explore Layout and save to remove the folder's own layout.": "Whether this folder keeps a layout of its own or follows the Explore layout.\n\nSet this to Explore Layout and save to remove the folder's own layout."
   },
   "muxapp": {
-    "Applications": "Applications",
     "Applications install from archives through the Archive Manager.": "Les applications s’installent à partir d’archives via le Gestionnaire d’archives.",
     "Archive Manager": "Gestionnaire d'archives",
     "Everything on your device that is not typically a game. Tools, utilities, ports and the odd bit of fun.\n\nPress A to launch one, and MENU to read what the highlighted application does.": "Tout ce qui, sur votre appareil, n’est pas vraiment un jeu : outils, utilitaires, ports et quelques petites curiosités.\n\nAppuyez sur A pour en lancer une, et sur MENU pour savoir ce que fait l’application sélectionnée.",
@@ -1276,7 +1272,6 @@
     "Applications you have installed, such as PortMaster and its ports.\n\nThese can be installed again later, so include them only if you would rather not set them up from scratch.": "Les applications que vous avez installées, comme PortMaster et ses ports.\n\nElles peuvent être réinstallées plus tard, incluez-les donc seulement si vous ne voulez pas les reconfigurer de zéro.",
     "Back Up Everything": "Tout sauvegarder",
     "Background Music": "Musique de fond",
-    "Backup": "Copie de sauvegarde",
     "Backup Destination": "Destination de la copie de sauvegarde",
     "Begins the backup using whatever you have selected above.\n\nThe finished backup is saved as a .muxbak file in the ARCHIVE folder, with a checksum manifest that is checked before it is restored from the Archive Manager.\n\nOn a full device this takes a while, so leave it to finish. Go make a nice cup of coffee!": "Lance la copie de sauvegarde avec tout ce que vous avez sélectionné ci-dessus.\n\nLa copie de sauvegarde terminée est enregistrée en fichier .muxbak dans le dossier ARCHIVE, avec un manifeste de contrôle vérifié avant toute restauration depuis le Gestionnaire d’archives.\n\nSur un appareil bien rempli, ça prend du temps, alors laissez-la se terminer. Allez vous faire un bon café !",
     "Box art, preview images, descriptions, video previews, manuals etc. for your content.\n\nThis can be rebuilt from a catalogue download, so leave it out if you want a smaller archive.": "Jaquettes, images d’aperçu, descriptions, vidéos d’aperçu, manuels, etc. pour votre contenu.\n\nTout ceci peut être reconstitué en téléchargeant un catalogue, laissez-le donc de côté si vous voulez une archive plus légère.",
@@ -1342,7 +1337,6 @@
     "Your saved Wi-Fi networks and their details.\n\nSaves retyping passwords after a fresh install.": "Vos réseaux Wi-Fi enregistrés et leurs informations.\n\nÉvite de retaper les mots de passe après une installation neuve."
   },
   "muxbtall": {
-    "Bluetooth": "Bluetooth",
     "Bluetooth is not available right now": "Le Bluetooth n’est pas disponible pour le moment",
     "Bluetooth is still starting, try again in a moment": "Le Bluetooth démarre encore, réessayez dans un instant",
     "Connect": "Connecter",
@@ -1414,7 +1408,6 @@
   "muxcolfilter": {
     "Applies a colour filter to the content you selected, which shifts how colours are drawn on screen. Useful for matching the look of the original display.": "Applique un filtre de couleur au contenu sélectionné, ce qui modifie le rendu des couleurs à l’écran. Pratique pour retrouver l’aspect de l’écran d’origine.",
     "Change the colour filter of your current selected content": "Modifiez le filtre de couleur du contenu sélectionné",
-    "Colour Filter": "Filtre de couleur",
     "No Colour Filters Found...": "Aucun filtre de couleur trouvé…"
   },
   "muxcollect": {
@@ -1434,7 +1427,6 @@
     "Borders": "Borders",
     "Colour": "Colour",
     "Custom": "Custom",
-    "Custom Colours": "Custom Colours",
     "Dialogue Background": "Dialogue Background",
     "Dialogue Text": "Dialogue Text",
     "Every section is back to Theme": "Every section is back to Theme",
@@ -1493,10 +1485,8 @@
   "muxconfig": {
     "Apply a group of settings in one step, including ready-made accessibility profiles for easier reading and calmer movement.\n\nYou can also save your own settings as a profile to keep or share.": "Apply a group of settings in one step, including ready-made accessibility profiles for easier reading and calmer movement.\n\nYou can also save your own settings as a profile to keep or share.",
     "Backup": "Copie de sauvegarde",
-    "Configuration": "Configuration",
     "Configuration gathers everything that changes how your device looks and behaves. Here you can adjust the interface, manage storage and networks, configure power and language, and back up your data.\n\nEach entry opens its own screen, and pressing MENU anywhere will show help for what you are looking at.": "Configuration gathers everything that changes how your device looks and behaves. Here you can adjust the interface, manage storage and networks, configure power and language, and back up your data.\n\nEach entry opens its own screen, and pressing MENU anywhere will show help for what you are looking at.",
     "Connectivity": "Connectivité",
-    "Cores": "Cores",
     "Customisation": "Personnalisation",
     "General": "General",
     "How the frontend looks, what appears in the header and footer, and the way lists behave as you move through them.": "How the frontend looks, what appears in the header and footer, and the way lists behave as you move through them.",
@@ -1511,12 +1501,10 @@
     "The everyday settings, covering the clock, language, brightness, volume, audio output and where the device starts up.\n\nMost of what you will want to change is in here.": "The everyday settings, covering the clock, language, brightness, volume, audio output and where the device starts up.\n\nMost of what you will want to change is in here.",
     "Themes, catalogue artwork, fonts, and anything else installed to change how MustardOS looks and sounds.\n\nContent options, backups and the advanced settings live here too.": "Themes, catalogue artwork, fonts, and anything else installed to change how MustardOS looks and sounds.\n\nContent options, backups and the advanced settings live here too.",
     "What is mounted where, how much room is left, and the tools for moving content between cards.\n\nCome here if content is not showing up or a card seems fuller than it should be.": "What is mounted where, how much room is left, and the tools for moving content between cards.\n\nCome here if content is not showing up or a card seems fuller than it should be.",
-    "Which emulator cores are installed, what each was built from, and whether a newer build has been published.\n\nRefresh to check, then pick a core to bring it up to date.": "Which emulator cores are installed, what each was built from, and whether a newer build has been published.\n\nRefresh to check, then pick a core to bring it up to date.",
     "Wi-Fi, Bluetooth, web services, and what happens when you plug the device into a computer.\n\nStart here if you need to get online or talk to something else.": "Wi-Fi, Bluetooth, web services, and what happens when you plug the device into a computer.\n\nStart here if you need to get online or talk to something else."
   },
   "muxconnect": {
     "Bluetooth": "Bluetooth",
-    "Connectivity": "Connectivity",
     "Device Link": "Device Link",
     "Gathers everything to do with getting your device online or paired with other hardware, covering networks, Bluetooth, proxies and the services that run over them.": "Type d’appareil, comme une manette, un casque ou une enceinte.",
     "Join a Wi-Fi network, either by choosing one nearby or from a profile you have saved.": "Join a Wi-Fi network, either by choosing one nearby or from a profile you have saved.",
@@ -1602,26 +1590,7 @@
   "muxcontrol": {
     "Change the control scheme of your current selected content": "Modifiez le schéma de contrôle de votre contenu actuellement sélectionné",
     "Chooses the control scheme for the content you selected, which decides how the physical buttons map to that system's controller.": "Chooses the control scheme for the content you selected, which decides how the physical buttons map to that system's controller.",
-    "Control": "Control",
     "No Control Schemes Found...": "No Control Schemes Found..."
-  },
-  "muxcore": {
-    "A newer build of this core has been published.": "A newer build of this core has been published.",
-    "Checking for updates": "Checking for updates",
-    "Cores": "Cores",
-    "Could not check for updates": "Could not check for updates",
-    "Could not download the core": "Could not download the core",
-    "Downloading core": "Downloading core",
-    "Every emulator core on the device and whether a newer build has been published.\n\nPress X to check, then pick a core to bring it up to date.": "Every emulator core on the device and whether a newer build has been published.\n\nPress X to check, then pick a core to bring it up to date.",
-    "Installed": "Installed",
-    "No cores found": "No cores found",
-    "Not Installed": "Not Installed",
-    "Press X to check for updates first": "Press X to check for updates first",
-    "Reinstall": "Reinstall",
-    "This core is not in the latest release": "This core is not in the latest release",
-    "This core is published but not installed.": "This core is published but not installed.",
-    "This core matches the published build.": "This core matches the published build.",
-    "Update": "Update"
   },
   "muxcustom": {
     "Alternative Theme": "Variantes du thème",
@@ -1663,7 +1632,6 @@
     "Content Shuffle": "Contenu aléatoire",
     "Custom": "Custom",
     "Custom Colours": "Custom Colours",
-    "Customisation": "Customisation",
     "Default": "Default",
     "Desktop": "Desktop",
     "Dock": "Dock",
@@ -1843,29 +1811,22 @@
     "Battery Used": "Battery Used",
     "Battery at Boot": "Battery at Boot",
     "Battery at Shutdown": "Battery at Shutdown",
-    "Boot Resources": "Boot Resources",
     "Boot Time": "Boot Time",
-    "Bootloader": "Bootloader",
     "Build": "Build",
     "Cannot edit if network is active!": "Cannot edit if network is active!",
     "Capacity": "Capacity",
     "Changing your device functions may cause unexpected behaviour or prevent the system from booting!": "Modifier les fonctions de votre appareil peut provoquer des comportements inattendus ou empêcher le démarrage du système !",
     "Channel": "Channel",
     "Charger": "Charger",
-    "Checking...": "Checking...",
     "Cores": "Cores",
     "DNS": "DNS",
     "Day(s)": "Day(s)",
     "Design Capacity": "Design Capacity",
-    "Details": "Details",
     "Device": "Appareil",
-    "Device Package": "Pack d’appareil",
-    "Device Tree": "Device Tree",
     "Device details exported": "Détails de l’appareil exportés",
     "Display": "Display",
     "Error exporting device details": "Erreur lors de l’exportation des détails de l’appareil",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Tout ce que MustardOS connaît de cet appareil, classé par sections. Gauche et droite pour passer de l’une à l’autre.",
-    "Frontend": "Frontend",
     "Gateway": "Gateway",
     "Governor": "Governor",
     "Graphics": "Graphics",
@@ -1890,22 +1851,17 @@
     "How much work the processor has had queued over the last one, five and fifteen minutes.": "How much work the processor has had queued over the last one, five and fifteen minutes.",
     "How strong the wireless signal is.": "How strong the wireless signal is.",
     "IP Address": "IP Address",
-    "Initial Ramdisk": "Initial Ramdisk",
     "Kernel": "Kernel",
-    "Kernel Modules": "Kernel Modules",
     "Last Charged": "Last Charged",
     "Load Average": "Load Average",
     "MAC Address": "MAC Address",
     "Memory": "Memory",
     "Memory Cache Dropped": "Memory Cache Dropped",
     "Minute(s)": "Minute(s)",
-    "Modifications": "Modifications",
     "Network": "Network",
     "Network Name": "Network Name",
     "Power History": "Power History",
     "Processor": "Processor",
-    "Release Metadata": "Release Metadata",
-    "Release Signature": "Release Signature",
     "Renderer": "Renderer",
     "Runtime": "Runtime",
     "Saving Hostname": "Saving Hostname",
@@ -1917,7 +1873,6 @@
     "Status": "Status",
     "Swap": "Swap",
     "System": "System",
-    "System Scripts": "System Scripts",
     "Tasks": "Tasks",
     "Temperature": "Temperature",
     "The Linux kernel version. Select it to see the hostname.": "The Linux kernel version. Select it to see the hostname.",
@@ -1959,18 +1914,7 @@
     "When the battery was last charged.": "Date de la dernière charge de la batterie.",
     "When the device last started up.": "Date du dernier démarrage de l’appareil.",
     "Whether a charger is currently connected.": "Indique si un chargeur est actuellement branché.",
-    "Whether the active device tree data matches the signed release manifest.": "Indique si les données Device Tree actives correspondent au manifeste signé de la version.",
     "Whether the battery is charging, discharging or full.": "Indique si la batterie est en charge, en décharge ou pleine.",
-    "Whether the bootloader matches the signed release manifest.": "Indique si le Bootloader correspond au manifeste signé de la version.",
-    "Whether the initial ramdisk matches the signed release manifest.": "Indique si le disque RAM initial correspond au manifeste signé de la version.",
-    "Whether the kernel matches the signed release manifest.": "Indique si le noyau correspond au manifeste signé de la version.",
-    "Whether the remaining protected boot resources match the signed release manifest.": "Indique si les autres ressources de démarrage protégées correspondent au manifeste signé de la version.",
-    "Whether the shipped MustardOS frontend files are unchanged.": "Indique si les fichiers d'origine de MustardOS Frontend sont intacts.",
-    "Whether the shipped MustardOS system scripts are unchanged.": "Indique si les scripts système d'origine de MustardOS sont intacts.",
-    "Whether the shipped kernel modules are unchanged.": "Indique si les modules du noyau d’origine sont intacts.",
-    "Whether the signed release metadata is unchanged.": "Indique si les métadonnées signées de la version sont intactes.",
-    "Whether this device's shipped configuration and support files are unchanged.": "Indique si la configuration et les fichiers de prise en charge d’origine de cet appareil sont intacts.",
-    "Whether this diagnostic manifest has a valid MustardOS release signature.": "Whether this diagnostic manifest has a valid MustardOS release signature.",
     "Your device details have been written to\n\n%s\n\nHandy to attach when reporting a problem.": "Your device details have been written to\n\n%s\n\nHandy to attach when reporting a problem."
   },
   "muxdevice": {
@@ -1992,7 +1936,6 @@
     "Whether the light settings are offered.\n\nWorked out for you, and of no use on a device fitted without lights.": "Whether the light settings are offered.\n\nWorked out for you, and of no use on a device fitted without lights."
   },
   "muxdistemp": {
-    "Colour Temperature": "Température de couleur",
     "Schedule": "Programmation",
     "Sunrise Temperature": "Température matinale",
     "Sunrise Time": "Heure de l’aube",
@@ -2053,7 +1996,6 @@
     "No Performance Levels Found...": "No Performance Levels Found...",
     "On this device: %u MHz": "On this device: %u MHz",
     "On this device: %u to %u MHz": "On this device: %u to %u MHz",
-    "Performance": "Performance",
     "Powersave": "Powersave",
     "Responsive": "Responsive",
     "Turbo": "Turbo",
@@ -2067,7 +2009,6 @@
     "Colour Space": "Espace colorimétrique",
     "Controls what the device sends over HDMI, covering resolution, colour depth and range. Options here apply once a display is connected.": "Gère ce que l'appareil envoie en HDMI, comme la résolution, la profondeur et la plage de couleurs. Les options s'appliquent quand un écran est branché.",
     "Full": "Complète",
-    "HDMI Settings": "Paramètres HDMI",
     "How colour is encoded on the way out.\n\nRGB suits most TVs. Try the others only if the colours look plainly wrong.": "How colour is encoded on the way out.\n\nRGB suits most TVs. Try the others only if the colours look plainly wrong.",
     "How many shades of each colour are sent.\n\nHigher is smoother, though not every TV and cable will accept it.": "How many shades of each colour are sent.\n\nHigher is smoother, though not every TV and cable will accept it.",
     "Limited": "Limitée",
@@ -2096,7 +2037,6 @@
     "Everything about the device itself, its battery and its network connection, grouped into sections.": "Tout sur l’appareil lui-même, sa batterie et sa connexion réseau, classé par sections.",
     "How long you have played each item and how often, gathered from the activity tracker.": "Durée et fréquence de jeu pour chaque élément, d’après le suivi d’activité.",
     "How much room is left on each mounted storage device.": "Espace libre restant sur chaque périphérique de stockage monté.",
-    "Information": "Information",
     "Input Tester": "Testeur de commandes",
     "Reload Frontend": "Recharger l’interface",
     "Reloading Frontend...": "Rechargement de l’interface…",
@@ -2115,14 +2055,11 @@
     "Checks that every button and stick reports correctly, which is worth doing before you begin.": "Vérifiez que chaque bouton et chaque stick répondent correctement, c’est utile avant de commencer.",
     "Choose how the primary storage should be prepared.": "Choisissez comment préparer le stockage principal.",
     "Clock": "Horloge",
-    "Date and Time": "Date et heure",
-    "Input Tester": "Testeur de commandes",
     "Install": "Installer",
     "Installer": "Installer",
     "Language": "Langue",
     "Prepares the storage and installs MustardOS.\n\nThis is the point of no return, so be sure anything you want off the card is already off it.": "Prepares the storage and installs MustardOS.\n\nThis is the point of no return, so be sure anything you want off the card is already off it.",
     "Profile": "Profile",
-    "Profiles": "Profiles",
     "Select your preferred language\n\nTranslations supported by Weblate": "Sélectionnez votre langue préférée\n\nTraductions prises en charge par Weblate",
     "Shutdown": "Éteindre",
     "Shuts the device down properly, so nothing is left half written to your card.": "Éteint correctement l’appareil pour ne pas abîmer les données de votre carte.",
@@ -2154,7 +2091,6 @@
     "Content Search": "Recherche de contenu",
     "Content Shader": "Content Shader",
     "Content Tag": "Étiquette du contenu",
-    "Cores": "Cores",
     "Custom Catalogue": "Catalogue personnalisé",
     "Custom RetroArch Configs": "Configurations RetroArch personnalisées",
     "Custom Themes": "Thèmes personnalisés",
@@ -2226,7 +2162,6 @@
     "Whether the colour filter can be changed.": "Indique si le filtre de couleur peut être modifié.",
     "Whether the content options screen can be opened at all.": "Indique si l'écran des options de contenu peut être ouvert.",
     "Whether the control scheme can be changed for content.": "Indique si le schéma de commandes peut être modifié depuis le contenu.",
-    "Whether the core manager can be opened to add or remove cores.": "Indique si le Gestionnaire de cœurs peut être ouvert pour ajouter ou retirer des cœurs.",
     "Whether the customisation screen can be opened, covering themes, artwork and sound.": "Indique si l'écran Personnalisation peut être ouvert, thèmes, illustrations et sons compris.",
     "Whether the date and time can be changed.": "Indique si la date et l’heure peuvent être modifiées",
     "Whether the device buttons can be remapped.": "Indique si les boutons de l’appareil peuvent être remappés.",
@@ -2262,7 +2197,6 @@
     "Chooses the language used throughout the interface. Additional languages can be downloaded, and the change applies as soon as it is selected.": "Chooses the language used throughout the interface. Additional languages can be downloaded, and the change applies as soon as it is selected.",
     "Downloading Language Updates": "Chargement des mises à jour linguistiques",
     "Error Retrieving Language Data": "Erreur lors de la récupération des données linguistiques",
-    "Language": "Language",
     "No Languages Found...": "No Languages Found...",
     "Saving Language": "Sauvegarde de la langue",
     "Select your preferred language": "Sélectionnez votre langue préférée"
@@ -2390,7 +2324,6 @@
     "Connect two handheld devices with a network adapter cable, or a USB-C cable, and they will find each other on their own for playing together.\n\nThis is not for moving files from a computer. For that, use USB Function or the Web Dashboard.": "Connect two handheld devices with a network adapter cable, or a USB-C cable, and they will find each other on their own for playing together.\n\nThis is not for moving files from a computer. For that, use USB Function or the Web Dashboard.",
     "Connected": "Connected",
     "Connection": "Connection",
-    "Device Link": "Device Link",
     "Link two devices with a USB-C data cable instead of network adapters.\n\nEnable it on both devices, then connect the charging port of one device to the other USB-C port of the second device. The second device powers the link and charges the first, so connect a charger to its own charging port for longer sessions.\n\nWhile it is enabled, USB Function is paused, and it returns when this is disabled.": "Link two devices with a USB-C data cable instead of network adapters.\n\nEnable it on both devices, then connect the charging port of one device to the other USB-C port of the second device. The second device powers the link and charges the first, so connect a charger to its own charging port for longer sessions.\n\nWhile it is enabled, USB Function is paused, and it returns when this is disabled.",
     "Looking For Other Device": "Looking For Other Device",
     "No Supported Adapter Found": "No Supported Adapter Found",
@@ -2412,7 +2345,6 @@
   },
   "muxlogo": {
     "Add images to the MUOS/logo folder on your current storage to choose from them here.": "Add images to the MUOS/logo folder on your current storage to choose from them here.",
-    "Boot Logo": "Boot Logo",
     "Boot Logo Size": "Boot Logo Size",
     "Centre Crop": "Centre Crop",
     "Choose how this image should fill the screen.": "Choose how this image should fill the screen.",
@@ -2572,8 +2504,7 @@
     "Year": "Year"
   },
   "muxmenuadjust": {
-    "How the Main Menu looks and the order of its items, on any theme.": "How the Main Menu looks and the order of its items, on any theme.",
-    "Main Menu": "Main Menu"
+    "How the Main Menu looks and the order of its items, on any theme.": "How the Main Menu looks and the order of its items, on any theme."
   },
   "muxnetadv": {
     "Adjusts how many retries the network connection script goes through before giving up": "Modifie le nombre de tentatives de connexion réseau effectuées par le script avant d'abandonner",
@@ -2594,7 +2525,6 @@
     "Module Compatibility": "Compatibilité des modules",
     "Module Retry": "Réessayer le chargement du module",
     "Module Wait Timer": "Minuterie d'attente du module",
-    "Network Settings": "Network Settings",
     "Overrides the DNS server for all connections (both DHCP and Static)\n\nDefault uses whatever DNS the profile or DHCP provides": "Overrides the DNS server for all connections (both DHCP and Static)\n\nDefault uses whatever DNS the profile or DHCP provides",
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Lancer le réseau au démarrage",
@@ -2642,7 +2572,6 @@
     "Priority": "Priority",
     "Profile Name": "Profile Name",
     "Profiles": "Profiles",
-    "Shows whether the Internet is currently available.": "Shows whether the Internet is currently available.",
     "Sign-in Required": "Sign-in Required",
     "Static": "Static",
     "Subnet CIDR": "Subnet CIDR",
@@ -2671,7 +2600,6 @@
     "No proxy server configured": "No proxy server configured",
     "Proxy Enabled": "Proxy Enabled",
     "Proxy Server": "Proxy Server",
-    "Proxy Settings": "Proxy Settings",
     "Proxy Type": "Proxy Type",
     "Proxy reachable": "Proxy reachable",
     "Proxy settings saved": "Proxy settings saved",
@@ -2700,7 +2628,6 @@
     "Manual": "Manual",
     "No Saved Networks Found": "No Saved Networks Found",
     "Scan for a nearby network and enter its password to save a profile.": "Scan for a nearby network and enter its password to save a profile.",
-    "Wi-Fi Network": "Wi-Fi Network",
     "Wired Ethernet Connection": "Wired Ethernet Connection"
   },
   "muxoption": {
@@ -2807,7 +2734,6 @@
     "Low Battery Scale": "Échelle de batterie faible",
     "Low Battery Transparency": "Transparence de batterie faible",
     "None": "Aucune",
-    "Overlay Options": "Overlay Options",
     "Places an image over the screen while content runs, which suits handheld shaders and bezels. Choose the overlay and how strongly it shows.": "Places an image over the screen while content runs, which suits handheld shaders and bezels. Choose the overlay and how strongly it shows.",
     "Scale": "Échelle",
     "Stretch": "Étirer",
@@ -2837,7 +2763,6 @@
     "Code must be exactly 6 characters": "Code must be exactly 6 characters",
     "Launch Code": "Launch Code",
     "Launch Message": "Launch Message",
-    "Passcode Settings": "Passcode Settings",
     "Passcode saved": "Passcode saved",
     "Safety Code": "Safety Code",
     "Sets the passcode and chooses which actions ask for it, covering start-up, launching content and changing settings. The code is a sequence of D-pad directions rather than numbers.": "Sets the passcode and chooses which actions ask for it, covering start-up, launching content and changing settings. The code is a sequence of D-pad directions rather than numbers.",
@@ -2921,7 +2846,6 @@
     "Mute on Display Timeout": "Mode muet après le délai d'affichage",
     "Mystify": "Mystify",
     "Pixel Moss": "Pixel Moss",
-    "Power": "Power",
     "Pulse Grid": "Pulse Grid",
     "Screensaver Speed": "Screensaver Speed",
     "Screensaver Type": "Screensaver Type",
@@ -2967,7 +2891,6 @@
     "Profile name": "Profile name",
     "Profile removed": "Profile removed",
     "Profile saved": "Profile saved",
-    "Profiles": "Profiles",
     "Profiles gather many settings into one choice. Apply a ready-made accessibility profile, a profile that came with your device, or one you have saved yourself.": "Profiles gather many settings into one choice. Apply a ready-made accessibility profile, a profile that came with your device, or one you have saved yourself.",
     "Puts back the settings you had before the last profile was applied. Choosing it again swaps back.": "Puts back the settings you had before the last profile was applied. Choosing it again swaps back.",
     "Reduced": "Reduced",
@@ -2985,7 +2908,6 @@
     "Uses plain, strongly contrasting colours whatever theme is active, so text stands clearly apart from what is behind it.": "Uses plain, strongly contrasting colours whatever theme is active, so text stands clearly apart from what is behind it."
   },
   "muxraopt": {
-    "Threaded Video": "Threaded Video",
     "Until RetroArch sorts their issue out with the threaded video option, you can toggle it here instead\n\nThis also may turn into a larger set of options in the future!": "En attendant que RetroArch résolve son problème avec l'option vidéo multithread, vous pouvez l'activer/désactiver ici.\n\nIl est possible que d'autres options soient ajoutées ultérieurement !"
   },
   "muxreader": {
@@ -3071,7 +2993,6 @@
     "Already In Use": "Already In Use",
     "Controller": "Controller",
     "Core Controls Required": "Core Controls Required",
-    "Input Remap": "Input Remap",
     "Mapping Saved": "Mapping Saved",
     "Modern": "Modern",
     "No Controller Detected": "No Controller Detected",
@@ -4017,7 +3938,6 @@
     "Mode": "Mode",
     "Off": "Off",
     "One of the lighting zones your device has, such as the left stick, the middle strip or a shoulder button.\n\nSelect it to open its own colour and brightness screen.": "One of the lighting zones your device has, such as the left stick, the middle strip or a shoulder button.\n\nSelect it to open its own colour and brightness screen.",
-    "RGB Lights": "RGB Lights",
     "Reset every zone and restore original brightness?": "Reset every zone and restore original brightness?",
     "Right Stick": "Right Stick",
     "Right Stick (Arc Left)": "Right Stick (Arc Left)",
@@ -4043,7 +3963,6 @@
     "Custom Format": "Custom Format",
     "DD/MM 12 Hour": "DD/MM 12 Hour",
     "DD/MM 24 Hour": "DD/MM 24 Hour",
-    "Date and Time": "Date and Time",
     "Day": "Jour",
     "Hour": "Heure",
     "How the clock is written in the header.\n\nChoose a 12 or 24 hour clock, with the date shown day first or month first, or pick Custom to write your own.": "How the clock is written in the header.\n\nChoose a 12 or 24 hour clock, with the date shown day first or month first, or pick Custom to write your own.",
@@ -4203,13 +4122,11 @@
   "muxshader": {
     "Applies a shader to the content you selected, which changes how it is drawn without altering the content itself. Shaders suit recreating the look of the original hardware.": "Applies a shader to the content you selected, which changes how it is drawn without altering the content itself. Shaders suit recreating the look of the original hardware.",
     "Change the shader of your current selected content": "Change the shader of your current selected content",
-    "No Shaders Found...": "No Shaders Found...",
-    "Shaders": "Shaders"
+    "No Shaders Found...": "No Shaders Found..."
   },
   "muxshot": {
     "Lists the screenshots taken on this device, newest first. Select one to view it full size, or remove any you no longer want. New screenshots appear here whenever you use the screenshot hotkey while content is running.": "Lists the screenshots taken on this device, newest first. Select one to view it full size, or remove any you no longer want. New screenshots appear here whenever you use the screenshot hotkey while content is running.",
     "No Screenshots Found": "Aucune capture d'écran trouvée",
-    "Screenshots": "Screenshots",
     "Screenshots are saved here when you use the screenshot hotkey while content is running.": "Screenshots are saved here when you use the screenshot hotkey while content is running.",
     "View your current screenshots": "Affichez vos captures d'écran actuelles"
   },
@@ -4234,7 +4151,6 @@
     "Set Explore sorting level for Default items (100 top of list 1 bottom of list)": "Set Explore sorting level for Default items (100 top of list 1 bottom of list)",
     "Set Explore sorting level for History items (100 top of list 1 bottom of list)": "Set Explore sorting level for History items (100 top of list 1 bottom of list)",
     "Set Explore sorting level for items tagged as %s (100 top of list 1 bottom of list)": "Set Explore sorting level for items tagged as %s (100 top of list 1 bottom of list)",
-    "Tag Sort Priority": "Tag Sort Priority",
     "Translated": "Traduit"
   },
   "muxsoundfont": {
@@ -4244,8 +4160,7 @@
     "Loading Preview": "Loading Preview",
     "No Soundfonts Found...": "No Soundfonts Found...",
     "Preview": "Preview",
-    "Select your preferred soundfont for MIDI music": "Select your preferred soundfont for MIDI music",
-    "Soundfont": "Soundfont"
+    "Select your preferred soundfont for MIDI music": "Select your preferred soundfont for MIDI music"
   },
   "muxspace": {
     "%s is the console's built-in storage, and its %d partitions look like the system it shipped with.\n\nPreparing it wipes all %.2f GB and the original system with it. MustardOS is not responsible for restoring that, and putting it back needs a computer and separate tools!": "%s is the console's built-in storage, and its %d partitions look like the system it shipped with.\n\nPreparing it wipes all %.2f GB and the original system with it. MustardOS is not responsible for restoring that, and putting it back needs a computer and separate tools!",
@@ -4278,7 +4193,6 @@
     "Quality Check": "Quality Check",
     "Reports how much room is used and free on each storage device attached to your system, so you can see at a glance where content is going.": "Reports how much room is used and free on each storage device attached to your system, so you can see at a glance where content is going.",
     "Secondary Storage": "Stockage secondaire",
-    "Storage Space": "Storage Space",
     "Suspected Fake": "Suspected Fake",
     "Suspicious": "Suspicious",
     "System Storage": "Stockage système",
@@ -4346,7 +4260,6 @@
     "Saves and Activity": "Saves and Activity",
     "Screenshots": "Captures d'écran",
     "Settings Profiles": "Settings Profiles",
-    "Storage": "Storage",
     "Sync Everything": "Sync Everything",
     "System": "System",
     "System BIOS": "BIOS systèmes",
@@ -4375,8 +4288,7 @@
     "No Tags Found...": "No Tags Found...",
     "Nothing Tagged...": "Nothing Tagged...",
     "Show only the content carrying the tag you pick, or choose None to show everything again": "Show only the content carrying the tag you pick, or choose None to show everything again",
-    "TAG SORT": "TAG SORT",
-    "Tag": "Tag"
+    "TAG SORT": "TAG SORT"
   },
   "muxtask": {
     "No Tasks Found": "Aucune tâche trouvée",
@@ -4424,7 +4336,6 @@
     "Yellow": "Yellow"
   },
   "muxtester": {
-    "Input Tester": "Input Tester",
     "Press DOWN + A to finish testing": "Appuyez sur BAS + A pour terminer le test",
     "Press DOWN + B to finish testing": "Appuyez sur BAS + B pour quitter le test"
   },
@@ -4434,7 +4345,6 @@
     "Lists the themes installed on your device. Select one to apply it and the interface changes immediately, covering colours, fonts, glyphs and wallpapers. Themes are installed from archives through the Archive Manager.": "Lists the themes installed on your device. Select one to apply it and the interface changes immediately, covering colours, fonts, glyphs and wallpapers. Themes are installed from archives through the Archive Manager.",
     "No Themes Installed...": "No Themes Installed...",
     "Theme Download": "Theme Download",
-    "Theme Picker": "Theme Picker",
     "Themes install from archives through the Archive Manager.": "Themes install from archives through the Archive Manager.",
     "There are no attributed credits!": "There are no attributed credits!",
     "This theme is protected from deletion!": "This theme is protected from deletion!"
@@ -4493,20 +4403,17 @@
     "Theme Options": "Theme Options"
   },
   "muxthird": {
-    "Every third party library this release is built with, listed alphabetically with its version.": "Every third party library this release is built with, listed alphabetically with its version.",
-    "Third Party": "Third Party"
+    "Every third party library this release is built with, listed alphabetically with its version.": "Every third party library this release is built with, listed alphabetically with its version."
   },
   "muxtimezone": {
     "Chooses the timezone your clock follows, listed by region and city. Pick your region first, then the closest city to you.": "Chooses the timezone your clock follows, listed by region and city. Pick your region first, then the closest city to you.",
     "No Timezones Found...": "No Timezones Found...",
     "Saving Timezone": "Sauvegarde du fuseau horaire",
-    "Select your preferred timezone": "Sélectionnez votre fuseau horaire préféré",
-    "Timezone": "Timezone"
+    "Select your preferred timezone": "Sélectionnez votre fuseau horaire préféré"
   },
   "muxtweakadv": {
     "Activity Tracker": "Moniteur d'activité",
     "Additional Cores": "Additional Cores",
-    "Advanced": "Advanced",
     "Android Debug Bridge": "Android Debug Bridge",
     "Applies community tested Pickles settings and core options to games known to need them, such as a core option that stops a game showing a black screen.\n\nGames are matched by their RetroAchievements hash, and the list is refreshed from the MustardOS extra repository when a network is available. Anything you change yourself always takes priority.": "Applies community tested Pickles settings and core options to games known to need them, such as a core option that stops a game showing a black screen.\n\nGames are matched by their RetroAchievements hash, and the list is refreshed from the MustardOS extra repository when a network is available. Anything you change yourself always takes priority.",
     "Audio": "Audio",
@@ -4549,7 +4456,6 @@
     "Input": "Input",
     "L Stick Only": "Joystick L seul",
     "L/R Stick": "Joysticks L/R",
-    "LED During Play": "LED active pendant le jeu",
     "Lets the audio hardware power down when nothing is playing, which saves a little battery.\n\nThe cost is that the first moment of sound after a quiet spell can be clipped. Turn it off if you keep losing the start of sounds.": "Lets the audio hardware power down when nothing is playing, which saves a little battery.\n\nThe cost is that the first moment of sound after a quiet spell can be clipped. Turn it off if you keep losing the start of sounds.",
     "Lets the device shut itself down if it gets too hot.\n\nThis is a safety net rather than something you will meet in ordinary use. Leave it on, as turning it off means nothing will step in if the device runs hot.": "Lets the device shut itself down if it gets too hot.\n\nThis is a safety net rather than something you will meet in ordinary use. Leave it on, as turning it off means nothing will step in if the device runs hot.",
     "Lets the display power down properly when the device sleeps rather than simply going dark.\n\nIt saves a little battery, but some screens come back with flicker or no picture at all. If yours misbehaves after a sleep, turn this off.": "Lets the display power down properly when the device sleeps rather than simply going dark.\n\nIt saves a little battery, but some screens come back with flicker or no picture at all. If yours misbehaves after a sleep, turn this off.",
@@ -4618,7 +4524,6 @@
     "When the device resumes content at boot, holds it back until the device has joined a network.\n\nOnly worth having on if you rely on achievements, netplay or other online features the moment content opens. It adds a wait to every resume, so leave it off otherwise.": "When the device resumes content at boot, holds it back until the device has joined a network.\n\nOnly worth having on if you rely on achievements, netplay or other online features the moment content opens. It adds a wait to every resume, so leave it off otherwise.",
     "Whether closing the lid puts the device to sleep, on the devices that have one.\n\nTurn it off if you would rather the lid did nothing at all.": "Whether closing the lid puts the device to sleep, on the devices that have one.\n\nTurn it off if you would rather the lid did nothing at all.",
     "Whether the device gives a short buzz when it starts up, goes to sleep and shuts down.\n\nThis covers those three moments only. Content manages its own rumble separately.": "Whether the device gives a short buzz when it starts up, goes to sleep and shuts down.\n\nThis covers those three moments only. Content manages its own rumble separately.",
-    "Whether the power light stays lit while content is loading.\n\nPurely cosmetic, and worth turning off if you would rather the light did not flash about while you are playing in the dark.": "Whether the power light stays lit while content is loading.\n\nPurely cosmetic, and worth turning off if you would rather the light did not flash about while you are playing in the dark.",
     "Which controls move you around the menus, the DPAD, the sticks, or both together.\n\nSet it to whichever you find yourself reaching for. On devices without sticks there is nothing here to change.": "Which controls move you around the menus, the DPAD, the sticks, or both together.\n\nSet it to whichever you find yourself reaching for. On devices without sticks there is nothing here to change.",
     "Which partition on a connected USB drive the device should mount.\n\nAlmost every drive is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "Which partition on a connected USB drive the device should mount.\n\nAlmost every drive is set up with a single partition, so this stays at 1 unless you have deliberately made more.",
     "Which partition on your second card the device should mount.\n\nAlmost every card is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "Which partition on your second card the device should mount.\n\nAlmost every card is set up with a single partition, so this stays at 1 unless you have deliberately made more.",
@@ -4642,7 +4547,6 @@
     "Device Volume": "Volume de la console",
     "Display Resolution": "Display Resolution",
     "Explore": "Explore",
-    "General": "General",
     "HDMI Output": "Sortie HDMI",
     "Headphones": "Headphones",
     "History": "Historique",
@@ -4818,8 +4722,7 @@
     "No network address yet": "Pas encore d’adresse réseau",
     "Scan the QR code or enter either address in a browser. The device code changes every thirty seconds and is required before the Web Dashboard can upload or delete anything.": "Scannez le QR code ou saisissez l’une des adresses dans un navigateur. Le code de la console change toutes les trente secondes et il est requis pour envoyer ou supprimer quoi que ce soit depuis le tableau de bord Web.",
     "The device code could not be read.": "Impossible de lire le code de la console.",
-    "Turn the Web Dashboard on to use a code.": "Activez le tableau de bord Web pour utiliser un code.",
-    "Web Dashboard Code": "Code du tableau de bord Web"
+    "Turn the Web Dashboard on to use a code.": "Activez le tableau de bord Web pour utiliser un code."
   },
   "muxwebserv": {
     "A home page in the browser showing what the device is doing, with activity, system information, remote viewing, playback controls, and device tools.\n\nSelect this to open its settings.": "Une page d’accueil dans le navigateur qui montre l’état de la console : activité, infos système, affichage à distance, commandes de lecture et outils.\n\nSélectionnez pour ouvrir ses réglages.",
@@ -4865,7 +4768,6 @@
     "Virtual Terminal": "Terminal virtuel",
     "Web Dashboard": "Tableau de bord Web",
     "Web Port": "Port Web",
-    "Web Services": "Service Web",
     "Whether Remote View protects what is on the screen.\n\nEnabled, Remote View needs the code from Web Dashboard Code and never captures private screens such as Web Dashboard Code, passcodes and passwords. Disabled, anyone on your network can open Remote View without unlocking and every screen is captured, including the Web Dashboard Code, which lets them unlock the dashboard too.": "Indique si l’affichage à distance protège le contenu de l’écran.\n\nActivé, l’affichage à distance demande le code de « Code du tableau de bord Web » et ne capture jamais les écrans privés, comme ce code, les codes d’accès et les mots de passe. Désactivé, n’importe qui sur votre réseau peut ouvrir l’affichage à distance sans le déverrouiller, et tous les écrans sont capturés, y compris le code du tableau de bord Web, ce qui permet aussi de déverrouiller le tableau de bord.",
     "Whether Remote View shows buttons, volume and brightness controls that work the device from the browser. Enabled with Sticks also adds the analogue sticks, on devices that have them, and lets a game controller connected to the browser move them.\n\nThey need Authentication and the code from Web Dashboard Code, because anyone using them can do anything you can do with the device in your hands. With Authentication and Remote View Privacy both disabled, they are open to anyone on your network, but only while Remote View is set to Live.": "«Ces commandes nécessitent l’authentification et le code de « Code du tableau de bord Web », car elles permettent de faire tout ce que vous feriez avec l’appareil en main. Si « Authentification » et « Confidentialité de l’affichage à distance » sont désactivés, elles sont accessibles à tout le réseau, mais seulement quand l’affichage à distance est réglé sur « En direct ».\n\n.",
     "Whether changes made through the Web Dashboard need a code.\n\nDisabled, anyone on your network can manage files, save from Editors and Tools, change History and Collections, and control Wasabi and Pickles without a code. Enabled, changes require the code from Web Dashboard Code.": "Indique si les modifications faites via le tableau de bord Web demandent un code.\n\nDésactivé, n’importe qui sur votre réseau peut gérer les fichiers, enregistrer depuis les éditeurs et les outils, modifier l’historique et les collections, et contrôler Wasabi et Pickles sans code. Activé, les modifications demandent le code de « Code du tableau de bord Web.",

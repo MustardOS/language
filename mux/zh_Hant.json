@@ -293,7 +293,6 @@
     "Black": "黑色",
     "Blue": "藍色",
     "Bold": "粗體",
-    "Boot Modifications": "開機檔案修改",
     "Boot Resources": "開機資源",
     "Boot Time": "開機時間",
     "Booted %s": "開機時間：%s",
@@ -925,7 +924,6 @@
     "Switched": "已切換",
     "System": "系統",
     "System Information": "系統資訊",
-    "System Modifications": "系統檔案修改",
     "System Scripts": "系統腳本",
     "System Storage": "系統儲存空間",
     "Systems": "系統",
@@ -1203,7 +1201,6 @@
     "The colour preset used while this folder is open, chosen from your saved presets and the preinstalled ones.\n\nSave a preset in Custom Colours first to use it here. Global keeps your usual Custom Colours.": "開啟此資料夾時使用的配色預設集，可從已儲存或內建的預設集中選擇。\n\n請先在「自訂顏色」中儲存預設集才能在此使用。「全域」則會維持您平時設定的自訂顏色。",
     "The gap in pixels between items in List.\n\nDefault uses the spacing the theme sets.": "「列表」中項目之間的像素間距。\n\n「預設」會使用主題設定的間距。",
     "The number of Explore folders with their own layout or colours from Customise.\n\nPress A to remove them all, so every folder follows the Explore layout and your usual Custom Colours.": "透過「自訂」設定了獨立版面或配色的「探索」資料夾數量。\n\n按 A 鍵可全部移除，讓所有資料夾跟隨「探索」版面及平時設定的自訂顏色。",
-    "Theme Adjustments": "主題調整",
     "Theme Default": "主題預設",
     "This Folder": "此資料夾",
     "This removes the layout and colours saved with Customise in every Explore folder.": "這會移除所有「探索」資料夾中透過「自訂」儲存的版面與配色。",
@@ -1215,7 +1212,6 @@
     "Whether this folder keeps a layout of its own or follows the Explore layout.\n\nSet this to Explore Layout and save to remove the folder's own layout.": "決定此資料夾要保留獨立版面，還是跟隨「探索」版面。\n\n設為「探索版面」並儲存即可移除此資料夾的獨立版面。"
   },
   "muxapp": {
-    "Applications": "應用程式",
     "Applications install from archives through the Archive Manager.": "應用程式需透過「封存檔管理員」從封存檔安裝。",
     "Archive Manager": "封存檔管理員",
     "Everything on your device that is not typically a game. Tools, utilities, ports and the odd bit of fun.\n\nPress A to launch one, and MENU to read what the highlighted application does.": "裝置上所有非傳統遊戲的內容，包含工具、實用程式、移植作品與趣味小品。\n\n按 A 鍵啟動項目，按 MENU 鍵查看反白應用程式的功能說明。",
@@ -1276,7 +1272,6 @@
     "Applications you have installed, such as PortMaster and its ports.\n\nThese can be installed again later, so include them only if you would rather not set them up from scratch.": "您已安裝的應用程式，例如 PortMaster 及其移植遊戲。\n\n這些項目日後皆可重新安裝，因此僅在不想從頭設定時才需勾選包含。",
     "Back Up Everything": "備份所有項目",
     "Background Music": "背景音樂",
-    "Backup": "備份",
     "Backup Destination": "備份目的地",
     "Begins the backup using whatever you have selected above.\n\nThe finished backup is saved as a .muxbak file in the ARCHIVE folder, with a checksum manifest that is checked before it is restored from the Archive Manager.\n\nOn a full device this takes a while, so leave it to finish. Go make a nice cup of coffee!": "使用上方勾選的項目開始備份。\n\n完成的備份將以 .muxbak 檔案儲存於 ARCHIVE 資料夾中，並附帶總和檢查碼清單，透過封存檔管理員還原前會先進行驗證。\n\n若裝置內資料較多會需要一點時間，請靜待完成。去泡杯好咖啡吧！",
     "Box art, preview images, descriptions, video previews, manuals etc. for your content.\n\nThis can be rebuilt from a catalogue download, so leave it out if you want a smaller archive.": "內容的封面圖、預覽圖、說明文字、預覽影片與說明書等資料。\n\n這些皆可透過下載目錄重新建立，若想縮小備份檔體積可略過此項。",
@@ -1342,7 +1337,6 @@
     "Your saved Wi-Fi networks and their details.\n\nSaves retyping passwords after a fresh install.": "您已儲存的 Wi-Fi 網路與連線詳細資訊。\n\n省去全新安裝後重新輸入密碼的麻煩。"
   },
   "muxbtall": {
-    "Bluetooth": "藍牙",
     "Bluetooth is not available right now": "目前無法使用藍牙功能",
     "Bluetooth is still starting, try again in a moment": "藍牙仍在啟動中，請稍後再試",
     "Connect": "連接",
@@ -1414,7 +1408,6 @@
   "muxcolfilter": {
     "Applies a colour filter to the content you selected, which shifts how colours are drawn on screen. Useful for matching the look of the original display.": "為所選內容套用色彩濾鏡，調整螢幕上的色彩呈現方式。適合用來還原原始掌機螢幕的顯示效果。",
     "Change the colour filter of your current selected content": "變更目前所選內容的顏色濾鏡",
-    "Colour Filter": "色彩濾鏡",
     "No Colour Filters Found...": "找不到任何色彩濾鏡……"
   },
   "muxcollect": {
@@ -1434,7 +1427,6 @@
     "Borders": "邊框",
     "Colour": "顏色",
     "Custom": "自訂",
-    "Custom Colours": "自訂顏色",
     "Dialogue Background": "對話框背景",
     "Dialogue Text": "對話框文字",
     "Every section is back to Theme": "所有區塊皆已恢復為主題設定",
@@ -1493,10 +1485,8 @@
   "muxconfig": {
     "Apply a group of settings in one step, including ready-made accessibility profiles for easier reading and calmer movement.\n\nYou can also save your own settings as a profile to keep or share.": "一次套用一組設定，包含現成的無障礙設定檔，讓閱讀更輕鬆、畫面動態更平緩。\n\n您也可以將自己的設定儲存為設定檔以便保留或分享。",
     "Backup": "備份",
-    "Configuration": "系統設定",
     "Configuration gathers everything that changes how your device looks and behaves. Here you can adjust the interface, manage storage and networks, configure power and language, and back up your data.\n\nEach entry opens its own screen, and pressing MENU anywhere will show help for what you are looking at.": "「設定」彙整了所有能改變裝置外觀與運作方式的選項。您可以在此調整介面、管理儲存空間與網路、設定電源與語言，以及備份資料。\n\n每個項目都會開啟獨立畫面，在任何位置按下 MENU 鍵皆可檢視目前項目的說明。",
     "Connectivity": "連線功能",
-    "Cores": "核心",
     "Customisation": "個人化自訂",
     "General": "一般",
     "How the frontend looks, what appears in the header and footer, and the way lists behave as you move through them.": "前端介面的外觀、頁首與頁尾顯示的內容，以及瀏覽列表時的捲動方式。",
@@ -1511,12 +1501,10 @@
     "The everyday settings, covering the clock, language, brightness, volume, audio output and where the device starts up.\n\nMost of what you will want to change is in here.": "日常基礎設定，涵蓋時鐘、語言、亮度、音量、音訊輸出以及開機啟動畫面。\n\n大多數您想調整的項目都在這裡。",
     "Themes, catalogue artwork, fonts, and anything else installed to change how MustardOS looks and sounds.\n\nContent options, backups and the advanced settings live here too.": "主題、目錄美術圖、字型，以及其他用來改變 MustardOS 視覺與音效的安裝項目。\n\n內容選項、備份與進階設定也位於此處。",
     "What is mounted where, how much room is left, and the tools for moving content between cards.\n\nCome here if content is not showing up or a card seems fuller than it should be.": "各儲存空間的掛載位置、剩餘容量，以及在記憶卡之間搬移內容的工具。\n\n若內容未顯示或記憶卡空間異常已滿，請來這裡查看。",
-    "Which emulator cores are installed, what each was built from, and whether a newer build has been published.\n\nRefresh to check, then pick a core to bring it up to date.": "已安裝的模擬器核心、各自的編譯來源版本，以及是否有發布較新的版本。\n\n重新整理即可檢查，接著選取核心進行更新。",
     "Wi-Fi, Bluetooth, web services, and what happens when you plug the device into a computer.\n\nStart here if you need to get online or talk to something else.": "Wi-Fi、藍牙、網路服務，以及將裝置連接到電腦時的運作模式。\n\n若需要連網或與其他裝置連線，請從這裡開始。"
   },
   "muxconnect": {
     "Bluetooth": "藍牙",
-    "Connectivity": "連線功能",
     "Device Link": "裝置連線",
     "Gathers everything to do with getting your device online or paired with other hardware, covering networks, Bluetooth, proxies and the services that run over them.": "彙整所有讓裝置連網或與其他硬體配對的功能，涵蓋網路、藍牙、代理伺服器以及相關網路服務。",
     "Join a Wi-Fi network, either by choosing one nearby or from a profile you have saved.": "加入 Wi-Fi 網路，可從附近的網路中選擇，或使用已儲存的網路設定檔。",
@@ -1602,26 +1590,7 @@
   "muxcontrol": {
     "Change the control scheme of your current selected content": "變更目前選定內容的控制方案",
     "Chooses the control scheme for the content you selected, which decides how the physical buttons map to that system's controller.": "為所選內容選擇按鍵配置方案，決定實體按鍵如何對應至該系統的控制器。",
-    "Control": "按鍵配置",
     "No Control Schemes Found...": "找不到任何按鍵配置方案……"
-  },
-  "muxcore": {
-    "A newer build of this core has been published.": "此核心已發布較新的建置版本。",
-    "Checking for updates": "正在檢查更新",
-    "Cores": "核心",
-    "Could not check for updates": "無法檢查更新",
-    "Could not download the core": "無法下載此核心",
-    "Downloading core": "正在下載核心",
-    "Every emulator core on the device and whether a newer build has been published.\n\nPress X to check, then pick a core to bring it up to date.": "裝置上的所有模擬器核心，以及是否有發布較新的建置版本。\n\n按 X 鍵檢查更新，接著選取核心即可更新至最新版本。",
-    "Installed": "已安裝",
-    "No cores found": "找不到任何核心",
-    "Not Installed": "未安裝",
-    "Press X to check for updates first": "請先按 X 鍵檢查更新",
-    "Reinstall": "重新安裝",
-    "This core is not in the latest release": "此核心未包含在最新版本中",
-    "This core is published but not installed.": "此核心已發布但尚未安裝。",
-    "This core matches the published build.": "此核心與目前已發布的建置版本相符。",
-    "Update": "更新"
   },
   "muxcustom": {
     "Alternative Theme": "主題選項",
@@ -1663,7 +1632,6 @@
     "Content Shuffle": "內容隨機播放",
     "Custom": "自訂",
     "Custom Colours": "自訂顏色",
-    "Customisation": "個人化自訂",
     "Default": "預設",
     "Desktop": "桌面",
     "Dock": "底座列",
@@ -1843,29 +1811,22 @@
     "Battery Used": "已消耗電量",
     "Battery at Boot": "開機時電量",
     "Battery at Shutdown": "關機時電量",
-    "Boot Resources": "開機資源",
     "Boot Time": "開機時間",
-    "Bootloader": "開機引導程式",
     "Build": "建置版本",
     "Cannot edit if network is active!": "網路連線使用中，無法編輯！",
     "Capacity": "容量",
     "Changing your device functions may cause unexpected behaviour or prevent the system from booting!": "變更裝置功能可能會導致異常行為或使系統無法開機！",
     "Channel": "頻道",
     "Charger": "充電器",
-    "Checking...": "正在檢查……",
     "Cores": "核心數",
     "DNS": "DNS",
     "Day(s)": "天",
     "Design Capacity": "設計容量",
-    "Details": "詳細資訊",
     "Device": "裝置",
-    "Device Package": "裝置套件",
-    "Device Tree": "裝置樹",
     "Device details exported": "已匯出裝置詳細資訊",
     "Display": "顯示器",
     "Error exporting device details": "匯出裝置詳細資訊時發生錯誤",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "MustardOS 偵測到的所有裝置資訊，並已依類別分組。按左鍵或右鍵可切換分頁。",
-    "Frontend": "前端介面",
     "Gateway": "預設閘道",
     "Governor": "調頻器",
     "Graphics": "繪圖晶片",
@@ -1890,22 +1851,17 @@
     "How much work the processor has had queued over the last one, five and fifteen minutes.": "過去 1、5 與 15 分鐘內處理器的平均排隊負載量。",
     "How strong the wireless signal is.": "無線網路訊號的強度。",
     "IP Address": "IP 位址",
-    "Initial Ramdisk": "初始記憶體磁碟",
     "Kernel": "核心",
-    "Kernel Modules": "核心模組",
     "Last Charged": "上次充電",
     "Load Average": "平均負載",
     "MAC Address": "MAC 位址",
     "Memory": "記憶體",
     "Memory Cache Dropped": "已釋放記憶體快取",
     "Minute(s)": "分鐘",
-    "Modifications": "系統修改狀態",
     "Network": "網路",
     "Network Name": "網路名稱",
     "Power History": "電源紀錄",
     "Processor": "處理器",
-    "Release Metadata": "發行版中繼資料",
-    "Release Signature": "發行版簽章",
     "Renderer": "算繪器",
     "Runtime": "運作時間",
     "Saving Hostname": "正在儲存主機名稱",
@@ -1917,7 +1873,6 @@
     "Status": "狀態",
     "Swap": "交換空間",
     "System": "系統",
-    "System Scripts": "系統腳本",
     "Tasks": "執行工作數",
     "Temperature": "溫度",
     "The Linux kernel version. Select it to see the hostname.": "Linux 核心版本。選取此項目可檢視主機名稱。",
@@ -1959,18 +1914,7 @@
     "When the battery was last charged.": "電池上次充電的時間。",
     "When the device last started up.": "裝置上次開機的時間。",
     "Whether a charger is currently connected.": "目前是否已連接充電器。",
-    "Whether the active device tree data matches the signed release manifest.": "目前啟用的裝置樹資料是否與已簽章的發行資訊清單相符。",
     "Whether the battery is charging, discharging or full.": "電池目前處於充電中、放電中或已充滿的狀態。",
-    "Whether the bootloader matches the signed release manifest.": "開機引導程式是否與已簽章的發行資訊清單相符。",
-    "Whether the initial ramdisk matches the signed release manifest.": "初始記憶體磁碟是否與已簽章的發行資訊清單相符。",
-    "Whether the kernel matches the signed release manifest.": "核心是否與已簽章的發行資訊清單相符。",
-    "Whether the remaining protected boot resources match the signed release manifest.": "其餘受保護的開機資源是否與已簽章的發行資訊清單相符。",
-    "Whether the shipped MustardOS frontend files are unchanged.": "內建的 MustardOS 前端介面檔案是否未遭更動。",
-    "Whether the shipped MustardOS system scripts are unchanged.": "內建的 MustardOS 系統腳本是否未遭更動。",
-    "Whether the shipped kernel modules are unchanged.": "內建的核心模組是否未遭更動。",
-    "Whether the signed release metadata is unchanged.": "已簽章的發行版中繼資料是否未遭更動。",
-    "Whether this device's shipped configuration and support files are unchanged.": "此裝置內建的設定檔與支援檔案是否未遭更動。",
-    "Whether this diagnostic manifest has a valid MustardOS release signature.": "此診斷資訊清單是否具備有效的 MustardOS 發行版簽章。",
     "Your device details have been written to\n\n%s\n\nHandy to attach when reporting a problem.": "您的裝置詳細資訊已寫入至\n\n%s\n\n回報系統問題時可附上此檔案以利排查。"
   },
   "muxdevice": {
@@ -1992,7 +1936,6 @@
     "Whether the light settings are offered.\n\nWorked out for you, and of no use on a device fitted without lights.": "此裝置是否提供燈光設定。\n\n系統已自動為您偵測設定，在未配備指示燈或氛圍燈的裝置上並無用處。"
   },
   "muxdistemp": {
-    "Colour Temperature": "色溫",
     "Schedule": "排程",
     "Sunrise Temperature": "日出色溫",
     "Sunrise Time": "日出時間",
@@ -2053,7 +1996,6 @@
     "No Performance Levels Found...": "找不到任何效能等級……",
     "On this device: %u MHz": "在此裝置上：%u MHz",
     "On this device: %u to %u MHz": "在此裝置上：%u 至 %u MHz",
-    "Performance": "極致效能",
     "Powersave": "最高省電",
     "Responsive": "靈敏",
     "Turbo": "渦輪加速",
@@ -2067,7 +2009,6 @@
     "Colour Space": "色彩空間",
     "Controls what the device sends over HDMI, covering resolution, colour depth and range. Options here apply once a display is connected.": "控制裝置透過 HDMI 輸出的訊號參數，涵蓋解析度、色彩深度與色彩範圍。連接外接顯示器後即會套用此處設定。",
     "Full": "全部",
-    "HDMI Settings": "HDMI 設定",
     "How colour is encoded on the way out.\n\nRGB suits most TVs. Try the others only if the colours look plainly wrong.": "輸出時的色彩編碼方式。\n\nRGB 適用於大多數電視，僅在畫面顏色明顯異常時才需嘗試其他選項。",
     "How many shades of each colour are sent.\n\nHigher is smoother, though not every TV and cable will accept it.": "每種顏色傳送的色階數量。\n\n數值越高色彩漸層越平順，但並非所有電視與傳輸線都支援高色深。",
     "Limited": "有限的",
@@ -2096,7 +2037,6 @@
     "Everything about the device itself, its battery and its network connection, grouped into sections.": "關於裝置硬體本身、電池與網路連線的所有資訊，並已依類別分組。",
     "How long you have played each item and how often, gathered from the activity tracker.": "彙整自活動追蹤器的數據，顯示您遊玩每個項目的總時長與頻率。",
     "How much room is left on each mounted storage device.": "各個已掛載儲存裝置的剩餘可用空間。",
-    "Information": "系統資訊",
     "Input Tester": "按鍵測試",
     "Reload Frontend": "重新載入前端介面",
     "Reloading Frontend...": "正在重新載入前端介面……",
@@ -2115,14 +2055,11 @@
     "Checks that every button and stick reports correctly, which is worth doing before you begin.": "檢查每個按鍵與搖桿是否正常回報訊號，建議在開始安裝前先進行測試。",
     "Choose how the primary storage should be prepared.": "選擇主要儲存空間的初始化格式。",
     "Clock": "時鐘",
-    "Date and Time": "日期和時間",
-    "Input Tester": "輸入測試器",
     "Install": "安裝",
     "Installer": "安裝程式",
     "Language": "語言",
     "Prepares the storage and installs MustardOS.\n\nThis is the point of no return, so be sure anything you want off the card is already off it.": "格式化儲存空間並安裝 MustardOS。\n\n執行後將無法復原，請務必確認已備份記憶卡上所有重要資料。",
     "Profile": "設定檔",
-    "Profiles": "設定檔",
     "Select your preferred language\n\nTranslations supported by Weblate": "選擇您的首選語言\n\n翻譯支援由Weblate提供",
     "Shutdown": "關機",
     "Shuts the device down properly, so nothing is left half written to your card.": "正常關閉裝置電源，確保記憶卡上不會留有未寫入完成的資料。",
@@ -2154,7 +2091,6 @@
     "Content Search": "內容搜尋",
     "Content Shader": "內容著色器",
     "Content Tag": "內容標籤",
-    "Cores": "核心",
     "Custom Catalogue": "自訂目錄",
     "Custom RetroArch Configs": "自訂RetroArch配置",
     "Custom Themes": "自訂主題",
@@ -2226,7 +2162,6 @@
     "Whether the colour filter can be changed.": "是否允許變更色彩濾鏡。",
     "Whether the content options screen can be opened at all.": "是否允許開啟「內容選項」畫面。",
     "Whether the control scheme can be changed for content.": "是否允許變更內容的按鍵配置方案。",
-    "Whether the core manager can be opened to add or remove cores.": "是否允許開啟核心管理員以新增或移除核心。",
     "Whether the customisation screen can be opened, covering themes, artwork and sound.": "是否允許開啟「自訂」畫面（涵蓋主題、美術圖與音效）。",
     "Whether the date and time can be changed.": "是否允許變更日期與時間。",
     "Whether the device buttons can be remapped.": "是否允許重新映射裝置實體按鍵。",
@@ -2262,7 +2197,6 @@
     "Chooses the language used throughout the interface. Additional languages can be downloaded, and the change applies as soon as it is selected.": "選擇整個介面使用的語言。可額外下載其他語言包，選取後會立即套用變更。",
     "Downloading Language Updates": "正在下載語言檔案更新",
     "Error Retrieving Language Data": "檢索語言數據時出錯",
-    "Language": "語言設定",
     "No Languages Found...": "找不到任何語言……",
     "Saving Language": "儲存語言設定",
     "Select your preferred language": "選擇您偏好的語言"
@@ -2390,7 +2324,6 @@
     "Connect two handheld devices with a network adapter cable, or a USB-C cable, and they will find each other on their own for playing together.\n\nThis is not for moving files from a computer. For that, use USB Function or the Web Dashboard.": "使用網路轉接線或 USB-C 傳輸線連接兩台掌機，它們便會自動偵測彼此以進行連線同樂。\n\n此功能並非用於從電腦傳輸檔案；若要傳檔，請使用「USB 功能」或「網頁儀表板」。",
     "Connected": "已連線",
     "Connection": "連線方式",
-    "Device Link": "裝置連線",
     "Link two devices with a USB-C data cable instead of network adapters.\n\nEnable it on both devices, then connect the charging port of one device to the other USB-C port of the second device. The second device powers the link and charges the first, so connect a charger to its own charging port for longer sessions.\n\nWhile it is enabled, USB Function is paused, and it returns when this is disabled.": "改用 USB-C 資料傳輸線連接兩台裝置，無需使用網路轉接器。\n\n請在兩台裝置上皆啟用此功能，然後將第一台裝置的充電埠連接至第二台裝置的另一個 USB-C 埠。第二台裝置會為連線供電並替第一台裝置充電，因此若需長時間遊玩，建議將充電器接上第二台裝置的充電埠。\n\n啟用此功能期間，「USB 功能」會暫時停用，關閉此功能後即會恢復。",
     "Looking For Other Device": "正在尋找其他裝置",
     "No Supported Adapter Found": "找不到支援的網路轉接器",
@@ -2412,7 +2345,6 @@
   },
   "muxlogo": {
     "Add images to the MUOS/logo folder on your current storage to choose from them here.": "請將圖片放入目前儲存空間的 MUOS/logo 資料夾中，即可在此處選取。",
-    "Boot Logo": "開機標誌",
     "Boot Logo Size": "開機標誌大小",
     "Centre Crop": "置中裁切",
     "Choose how this image should fill the screen.": "選擇此圖片填滿螢幕的顯示方式。",
@@ -2572,8 +2504,7 @@
     "Year": "年份"
   },
   "muxmenuadjust": {
-    "How the Main Menu looks and the order of its items, on any theme.": "自訂任何主題下主選單的外觀樣式與項目排列順序。",
-    "Main Menu": "主選單"
+    "How the Main Menu looks and the order of its items, on any theme.": "自訂任何主題下主選單的外觀樣式與項目排列順序。"
   },
   "muxnetadv": {
     "Adjusts how many retries the network connection script goes through before giving up": "調整網路連線腳本在放棄之前嘗試重試的次數",
@@ -2594,7 +2525,6 @@
     "Module Compatibility": "模組相容性",
     "Module Retry": "模組重試",
     "Module Wait Timer": "模組等待定時器",
-    "Network Settings": "網路設定",
     "Overrides the DNS server for all connections (both DHCP and Static)\n\nDefault uses whatever DNS the profile or DHCP provides": "覆寫所有連線（包含 DHCP 與靜態 IP）的 DNS 伺服器\n\n「預設」則使用設定檔或 DHCP 提供的 DNS 位址",
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "開機時啟動網路",
@@ -2642,7 +2572,6 @@
     "Priority": "優先順序",
     "Profile Name": "設定檔名稱",
     "Profiles": "網路設定檔",
-    "Shows whether the Internet is currently available.": "顯示目前是否可連線至網際網路。",
     "Sign-in Required": "需要網頁登入驗證",
     "Static": "靜態 IP",
     "Subnet CIDR": "子網路 CIDR",
@@ -2671,7 +2600,6 @@
     "No proxy server configured": "尚未設定代理伺服器",
     "Proxy Enabled": "啟用代理伺服器",
     "Proxy Server": "代理伺服器",
-    "Proxy Settings": "代理伺服器設定",
     "Proxy Type": "代理伺服器類型",
     "Proxy reachable": "代理伺服器可連線",
     "Proxy settings saved": "已儲存代理伺服器設定",
@@ -2700,7 +2628,6 @@
     "Manual": "手動",
     "No Saved Networks Found": "找不到已儲存的網路",
     "Scan for a nearby network and enter its password to save a profile.": "掃描附近的網路並輸入密碼以儲存為網路設定檔。",
-    "Wi-Fi Network": "Wi-Fi 網路",
     "Wired Ethernet Connection": "有線乙太網路連線"
   },
   "muxoption": {
@@ -2807,7 +2734,6 @@
     "Low Battery Scale": "低電量比例",
     "Low Battery Transparency": "低電量透明度",
     "None": "無",
-    "Overlay Options": "覆蓋圖層選項",
     "Places an image over the screen while content runs, which suits handheld shaders and bezels. Choose the overlay and how strongly it shows.": "在執行內容時於螢幕上方疊加圖片，非常適合搭配掌機著色器與螢幕邊框使用。請選擇覆蓋圖層及其顯示強度。",
     "Scale": "比例",
     "Stretch": "拉伸",
@@ -2837,7 +2763,6 @@
     "Code must be exactly 6 characters": "密碼必須剛好為 6 個字元",
     "Launch Code": "啟動密碼",
     "Launch Message": "啟動訊息",
-    "Passcode Settings": "密碼設定",
     "Passcode saved": "密碼已儲存",
     "Safety Code": "安全密碼",
     "Sets the passcode and chooses which actions ask for it, covering start-up, launching content and changing settings. The code is a sequence of D-pad directions rather than numbers.": "設定密碼並選擇需要驗證密碼的操作（涵蓋開機、啟動內容與變更設定）。密碼是由方向鍵組成的序列，而非數字。",
@@ -2921,7 +2846,6 @@
     "Mute on Display Timeout": "閒置熄屏時靜音",
     "Mystify": "迷惑",
     "Pixel Moss": "像素青苔",
-    "Power": "電源",
     "Pulse Grid": "脈衝網格",
     "Screensaver Speed": "螢幕保護程式速度",
     "Screensaver Type": "螢幕保護程式類型",
@@ -2967,7 +2891,6 @@
     "Profile name": "設定檔名稱",
     "Profile removed": "已移除設定檔",
     "Profile saved": "已儲存設定檔",
-    "Profiles": "設定檔",
     "Profiles gather many settings into one choice. Apply a ready-made accessibility profile, a profile that came with your device, or one you have saved yourself.": "設定檔將多項系統設定整合為單一選項。您可以套用現成的無障礙設定檔、裝置隨附的預設檔，或您自己儲存的設定檔。",
     "Puts back the settings you had before the last profile was applied. Choosing it again swaps back.": "恢復為套用上一個設定檔之前的設定狀態。再次選取則會切換回來。",
     "Reduced": "減弱",
@@ -2985,7 +2908,6 @@
     "Uses plain, strongly contrasting colours whatever theme is active, so text stands clearly apart from what is behind it.": "無論目前套用哪個主題，皆使用純粹且高對比的色彩配置，讓文字與背景之間保持清晰分明。"
   },
   "muxraopt": {
-    "Threaded Video": "多執行緒視訊",
     "Until RetroArch sorts their issue out with the threaded video option, you can toggle it here instead\n\nThis also may turn into a larger set of options in the future!": "在RetroArch解決多線程視訊選項的問題之前，您可以先在這裡切換該選項。\n\n未來這裡可能會提供更多選項！"
   },
   "muxreader": {
@@ -3071,7 +2993,6 @@
     "Already In Use": "已被使用",
     "Controller": "控制器",
     "Core Controls Required": "必須保留核心操作按鍵",
-    "Input Remap": "輸入重新映射",
     "Mapping Saved": "按鍵映射已儲存",
     "Modern": "現代",
     "No Controller Detected": "未偵測到控制器",
@@ -4017,7 +3938,6 @@
     "Mode": "模式",
     "Off": "關閉",
     "One of the lighting zones your device has, such as the left stick, the middle strip or a shoulder button.\n\nSelect it to open its own colour and brightness screen.": "裝置上的其中一個燈光區域，例如左類比搖桿、中央燈條或肩鍵。\n\n選取即可開啟該燈區的專屬顏色與亮度設定畫面。",
-    "RGB Lights": "RGB 燈效",
     "Reset every zone and restore original brightness?": "確定要重設所有燈區並恢復預設亮度嗎？",
     "Right Stick": "右類比搖桿",
     "Right Stick (Arc Left)": "右類比搖桿（左側弧光）",
@@ -4043,7 +3963,6 @@
     "Custom Format": "自訂格式",
     "DD/MM 12 Hour": "日/月 12 小時制",
     "DD/MM 24 Hour": "日/月 24 小時制",
-    "Date and Time": "日期與時間",
     "Day": "日",
     "Hour": "時",
     "How the clock is written in the header.\n\nChoose a 12 or 24 hour clock, with the date shown day first or month first, or pick Custom to write your own.": "頁首時鐘的顯示格式。\n\n可選擇 12 小時制或 24 小時制、日期以「日」或「月」優先顯示，或選擇「自訂」自行編寫格式。",
@@ -4203,13 +4122,11 @@
   "muxshader": {
     "Applies a shader to the content you selected, which changes how it is drawn without altering the content itself. Shaders suit recreating the look of the original hardware.": "為所選內容套用著色器，在不更動原始檔案的情況下改變畫面繪製效果。著色器非常適合用來還原原始主機螢幕的顯示質感。",
     "Change the shader of your current selected content": "變更目前所選內容的著色器",
-    "No Shaders Found...": "找不到任何著色器…",
-    "Shaders": "著色器"
+    "No Shaders Found...": "找不到任何著色器…"
   },
   "muxshot": {
     "Lists the screenshots taken on this device, newest first. Select one to view it full size, or remove any you no longer want. New screenshots appear here whenever you use the screenshot hotkey while content is running.": "列出此裝置上拍攝的所有螢幕截圖（最新的排在最前面）。選取項目可全螢幕檢視或刪除不需要的截圖。執行內容時按下截圖快捷鍵，新截圖便會顯示於此處。",
     "No Screenshots Found": "找不到螢幕截圖",
-    "Screenshots": "螢幕截圖",
     "Screenshots are saved here when you use the screenshot hotkey while content is running.": "執行內容時按下截圖快捷鍵，螢幕截圖將會儲存在此處。",
     "View your current screenshots": "查看您目前的螢幕截圖"
   },
@@ -4234,7 +4151,6 @@
     "Set Explore sorting level for Default items (100 top of list 1 bottom of list)": "設定「探索」中「預設」項目的排序權重（100 排在列表最頂端，1 排在最底端）",
     "Set Explore sorting level for History items (100 top of list 1 bottom of list)": "設定「探索」中「歷史紀錄」項目的排序權重（100 排在列表最頂端，1 排在最底端）",
     "Set Explore sorting level for items tagged as %s (100 top of list 1 bottom of list)": "設定「探索」中標記為「%s」之項目的排序權重（100 排在列表最頂端，1 排在最底端）",
-    "Tag Sort Priority": "標籤排序優先權",
     "Translated": "已翻譯"
   },
   "muxsoundfont": {
@@ -4244,8 +4160,7 @@
     "Loading Preview": "正在載入預聽音訊",
     "No Soundfonts Found...": "找不到任何音色庫……",
     "Preview": "預聽",
-    "Select your preferred soundfont for MIDI music": "選擇偏好的 MIDI 音樂音色庫",
-    "Soundfont": "音色庫"
+    "Select your preferred soundfont for MIDI music": "選擇偏好的 MIDI 音樂音色庫"
   },
   "muxspace": {
     "%s is the console's built-in storage, and its %d partitions look like the system it shipped with.\n\nPreparing it wipes all %.2f GB and the original system with it. MustardOS is not responsible for restoring that, and putting it back needs a computer and separate tools!": "%s 是主機的內建儲存空間，且其 %d 個分割區看起來包含出廠時的原廠系統。\n\n初始化此儲存空間將會清除全部 %.2f GB 的資料連同原廠系統一併刪除。MustardOS 不負責還原原廠系統，若要恢復必須透過電腦與專用工具操作！",
@@ -4278,7 +4193,6 @@
     "Quality Check": "品質檢測",
     "Reports how much room is used and free on each storage device attached to your system, so you can see at a glance where content is going.": "顯示系統上每個已連接儲存裝置的已用與可用空間，讓您一眼掌握內容的存放位置與容量狀態。",
     "Secondary Storage": "次要儲存空間（SD2）",
-    "Storage Space": "儲存空間資訊",
     "Suspected Fake": "疑似仿冒",
     "Suspicious": "可疑",
     "System Storage": "系統儲存空間",
@@ -4346,7 +4260,6 @@
     "Saves and Activity": "存檔與活動紀錄",
     "Screenshots": "螢幕截圖",
     "Settings Profiles": "設定檔",
-    "Storage": "儲存空間",
     "Sync Everything": "全部同步",
     "System": "系統",
     "System BIOS": "系統BIOS",
@@ -4375,8 +4288,7 @@
     "No Tags Found...": "找不到任何標籤……",
     "Nothing Tagged...": "尚未標記任何內容……",
     "Show only the content carrying the tag you pick, or choose None to show everything again": "僅顯示帶有指定標籤的內容，或選擇「無」以重新顯示所有內容",
-    "TAG SORT": "標籤排序",
-    "Tag": "標籤"
+    "TAG SORT": "標籤排序"
   },
   "muxtask": {
     "No Tasks Found": "找不到任務腳本",
@@ -4424,7 +4336,6 @@
     "Yellow": "黃色"
   },
   "muxtester": {
-    "Input Tester": "控制器輸入測試",
     "Press DOWN + A to finish testing": "按方向鍵下 + A完成測試",
     "Press DOWN + B to finish testing": "按方向鍵下 + B結束測試"
   },
@@ -4434,7 +4345,6 @@
     "Lists the themes installed on your device. Select one to apply it and the interface changes immediately, covering colours, fonts, glyphs and wallpapers. Themes are installed from archives through the Archive Manager.": "列出裝置上已安裝的主題。選取任一主題即可立即套用並變更介面外觀，涵蓋配色、字型、圖示字形與桌布。主題需透過「封存檔管理員」從封存檔進行安裝。",
     "No Themes Installed...": "尚未安裝任何主題……",
     "Theme Download": "主題下載",
-    "Theme Picker": "佈景主題選擇器",
     "Themes install from archives through the Archive Manager.": "主題需透過「封存檔管理員」從封存檔進行安裝。",
     "There are no attributed credits!": "此項目沒有標註製作人員名單！",
     "This theme is protected from deletion!": "此主題受到保護，無法刪除！"
@@ -4493,20 +4403,17 @@
     "Theme Options": "主題選項"
   },
   "muxthird": {
-    "Every third party library this release is built with, listed alphabetically with its version.": "此發行版本建置時使用的所有第三方函式庫，依英文字母順序排列並附帶版本資訊。",
-    "Third Party": "第三方元件"
+    "Every third party library this release is built with, listed alphabetically with its version.": "此發行版本建置時使用的所有第三方函式庫，依英文字母順序排列並附帶版本資訊。"
   },
   "muxtimezone": {
     "Chooses the timezone your clock follows, listed by region and city. Pick your region first, then the closest city to you.": "選擇時鐘所使用的時區，依地區與城市列出。請先選擇所在地區，再挑選距離您最近的城市。",
     "No Timezones Found...": "找不到任何時區……",
     "Saving Timezone": "儲存時區設定",
-    "Select your preferred timezone": "選擇您的當前時區",
-    "Timezone": "時區"
+    "Select your preferred timezone": "選擇您的當前時區"
   },
   "muxtweakadv": {
     "Activity Tracker": "活動追蹤器",
     "Additional Cores": "額外核心",
-    "Advanced": "進階設定",
     "Android Debug Bridge": "ADB安卓調試橋",
     "Applies community tested Pickles settings and core options to games known to need them, such as a core option that stops a game showing a black screen.\n\nGames are matched by their RetroAchievements hash, and the list is refreshed from the MustardOS extra repository when a network is available. Anything you change yourself always takes priority.": "為已知有特殊需求的遊戲自動套用社群測試通過的 Pickles 設定與核心選項（例如修正特定遊戲黑畫面問題的核心選項）。\n\n系統會透過 RetroAchievements 雜湊值比對遊戲，並在連線至網路時從 MustardOS 擴充套件庫更新清單。您自己手動修改的設定永遠具有最高優先權。",
     "Audio": "音訊",
@@ -4549,7 +4456,6 @@
     "Input": "輸入",
     "L Stick Only": "僅限左搖桿",
     "L/R Stick": "左/右搖桿",
-    "LED During Play": "遊戲時LED開關",
     "Lets the audio hardware power down when nothing is playing, which saves a little battery.\n\nThe cost is that the first moment of sound after a quiet spell can be clipped. Turn it off if you keep losing the start of sounds.": "在沒有播放任何聲音時關閉音訊硬體電源，可稍微節省電量。\n\n代價是靜音一段時間後剛開始播放聲音的瞬間可能會被截斷。若音效開頭經常漏音，請關閉此功能。",
     "Lets the device shut itself down if it gets too hot.\n\nThis is a safety net rather than something you will meet in ordinary use. Leave it on, as turning it off means nothing will step in if the device runs hot.": "當裝置溫度過高時自動執行關機保護。\n\n這是防止硬體過熱損壞的安全機制，日常正常使用下不會觸發。建議保持開啟，關閉後若裝置過熱將不會有任何保護措施。",
     "Lets the display power down properly when the device sleeps rather than simply going dark.\n\nIt saves a little battery, but some screens come back with flicker or no picture at all. If yours misbehaves after a sleep, turn this off.": "讓裝置進入休眠時徹底關閉螢幕面板電源，而不僅是將畫面變黑。\n\n這能稍微節省電量，但部分螢幕在喚醒後可能會出現閃爍或完全無畫面的情況。若您的螢幕在休眠喚醒後出現異常，請關閉此選項。",
@@ -4618,7 +4524,6 @@
     "When the device resumes content at boot, holds it back until the device has joined a network.\n\nOnly worth having on if you rely on achievements, netplay or other online features the moment content opens. It adds a wait to every resume, so leave it off otherwise.": "當裝置在開機時自動恢復先前內容，先暫緩啟動直到成功連上網路。\n\n僅在開啟遊戲瞬間就需要連線成就、網路對戰或其他線上功能時才值得開啟；由於每次恢復都會增加等待時間，平時建議保持關閉。",
     "Whether closing the lid puts the device to sleep, on the devices that have one.\n\nTurn it off if you would rather the lid did nothing at all.": "在具備上蓋感應器的機型上，闔上螢幕上蓋時是否讓裝置進入休眠。\n\n若希望闔蓋時不做任何動作，請關閉此選項。",
     "Whether the device gives a short buzz when it starts up, goes to sleep and shuts down.\n\nThis covers those three moments only. Content manages its own rumble separately.": "在裝置開機、進入休眠與關機時是否發出簡短震動提示。\n\n此設定僅涵蓋這三個系統狀態時機，遊戲內的震動效果則由各內容獨立控制。",
-    "Whether the power light stays lit while content is loading.\n\nPurely cosmetic, and worth turning off if you would rather the light did not flash about while you are playing in the dark.": "載入內容期間電源指示燈是否保持亮起。\n\n純屬外觀燈效設定；若在黑暗中遊玩時不希望指示燈閃爍干擾視線，建議關閉此選項。",
     "Which controls move you around the menus, the DPAD, the sticks, or both together.\n\nSet it to whichever you find yourself reaching for. On devices without sticks there is nothing here to change.": "決定使用十字方向鍵、類比搖桿或兩者同時操作選單游標。\n\n請依您最順手的操作習慣選擇；若裝置本身沒有類比搖桿，則無需變更此項目。",
     "Which partition on a connected USB drive the device should mount.\n\nAlmost every drive is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "指定要掛載外接 USB 隨身碟的哪一個分割區。\n\n絕大多數隨身碟都只有單一分割區，除非您刻意切割了多個分割區，否則維持預設的 1 即可。",
     "Which partition on your second card the device should mount.\n\nAlmost every card is set up with a single partition, so this stays at 1 unless you have deliberately made more.": "指定要掛載第二張記憶卡的哪一個分割區。\n\n絕大多數記憶卡都只有單一分割區，除非您刻意切割了多個分割區，否則維持預設的 1 即可。",
@@ -4642,7 +4547,6 @@
     "Device Volume": "設備音量",
     "Display Resolution": "顯示解析度",
     "Explore": "探索",
-    "General": "一般",
     "HDMI Output": "HDMI輸出",
     "Headphones": "耳機",
     "History": "遊玩記錄",
@@ -4818,8 +4722,7 @@
     "No network address yet": "尚未取得網路位址",
     "Scan the QR code or enter either address in a browser. The device code changes every thirty seconds and is required before the Web Dashboard can upload or delete anything.": "請掃描 QR 碼或在瀏覽器中輸入任一網址。裝置驗證碼每 30 秒更新一次，在網頁儀表板上傳或刪除任何檔案前都必須輸入此驗證碼。",
     "The device code could not be read.": "無法讀取裝置驗證碼。",
-    "Turn the Web Dashboard on to use a code.": "請先開啟網頁儀表板才能使用驗證碼。",
-    "Web Dashboard Code": "網頁儀表板驗證碼"
+    "Turn the Web Dashboard on to use a code.": "請先開啟網頁儀表板才能使用驗證碼。"
   },
   "muxwebserv": {
     "A home page in the browser showing what the device is doing, with activity, system information, remote viewing, playback controls, and device tools.\n\nSelect this to open its settings.": "在瀏覽器中顯示裝置運作狀態的首頁，提供活動紀錄、系統資訊、遠端畫面檢視、播放控制與裝置工具。\n\n選取此項目可開啟相關設定。",
@@ -4865,7 +4768,6 @@
     "Virtual Terminal": "虛擬終端",
     "Web Dashboard": "網頁儀表板",
     "Web Port": "網頁連接埠",
-    "Web Services": "網路服務設定",
     "Whether Remote View protects what is on the screen.\n\nEnabled, Remote View needs the code from Web Dashboard Code and never captures private screens such as Web Dashboard Code, passcodes and passwords. Disabled, anyone on your network can open Remote View without unlocking and every screen is captured, including the Web Dashboard Code, which lets them unlock the dashboard too.": "決定「遠端檢視」是否保護螢幕上的隱私畫面。\n\n啟用時，「遠端檢視」必須輸入「網頁儀表板驗證碼」，且絕不會擷取「網頁儀表板驗證碼」、系統密碼與帳號密碼等隱私畫面。停用時，同一網路上的任何人無需解鎖即可開啟「遠端檢視」，且所有畫面（包含網頁儀表板驗證碼）都會被擷取，這代表對方也能藉此解鎖儀表板。",
     "Whether Remote View shows buttons, volume and brightness controls that work the device from the browser. Enabled with Sticks also adds the analogue sticks, on devices that have them, and lets a game controller connected to the browser move them.\n\nThey need Authentication and the code from Web Dashboard Code, because anyone using them can do anything you can do with the device in your hands. With Authentication and Remote View Privacy both disabled, they are open to anyone on your network, but only while Remote View is set to Live.": "決定「遠端檢視」是否在瀏覽器中顯示可操作裝置的按鍵、音量與亮度控制項。在具備類比搖桿的裝置上，選擇「啟用（含類比搖桿）」還會加入虛擬類比搖桿，並支援使用連接至瀏覽器的實體遊戲控制器進行操作。\n\n此功能需要開啟身分驗證並輸入「網頁儀表板驗證碼」，因為任何能操作遠端控制的人都能執行與您手持裝置時相同的操作。若同時停用「身分驗證」與「遠端檢視隱私」，則僅在「遠端檢視」設為「即時」時對同一網路上的所有人開放。",
     "Whether changes made through the Web Dashboard need a code.\n\nDisabled, anyone on your network can manage files, save from Editors and Tools, change History and Collections, and control Wasabi and Pickles without a code. Enabled, changes require the code from Web Dashboard Code.": "決定透過網頁儀表板進行變更時是否需要驗證碼。\n\n停用時，同一網路上的任何人無需驗證碼即可管理檔案、透過編輯器與工具儲存變更、修改歷史紀錄與收藏清單，以及控制 Wasabi 與 Pickles。啟用時，則必須輸入「網頁儀表板驗證碼」才能進行變更。",
