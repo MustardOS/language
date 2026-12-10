@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Regola quanti tentativi esegue lo script di connessione di rete prima di arrendersi",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Regola il numero massimo di tentativi di caricamento del modulo di rete con Compatibilità Modulo abilitata. Aumenta questo valore se non riesci ancora a connetterti al Wi-Fi.\n\nAumentare questo valore può allungare notevolmente i tempi di avvio.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Regola il tempo massimo di attesa per la comparsa dell'interfaccia di rete.\n\nATTENZIONE:\nSe abiliti Compatibilità Modulo, è sconsigliato aumentare questo valore perché allungherà i tempi di avvio!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Monitoraggio Connessione",
     "Connection Retry": "Tentativi Connessione",
     "Default": "Predefinito",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Attiva Rete all'Avvio",
     "Start Network on Wake": "Attiva Rete al Risveglio",
-    "System DNS": "DNS di Sistema"
+    "System DNS": "DNS di Sistema",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "Errore Connessione AP",
