@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Điều chỉnh số lần thử lại kết nối mạng mà tập lệnh thực hiện trước khi từ bỏ",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Tinh chỉnh số lần nạp mô-dun mạng với Tương Thích Mô-đun được kích hoạt. Tăng giá trị tùy chọn này nếu như bạn vẫn không thể kết nối tới wifi\n\nTăng giá trị tùy chọn này có thể dẫn đến thời gian khởi động tăng lên một cách đáng kể.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Tinh chỉnh số thời gian đợi để giao diện mạng hiển thị.\n\nCHÚ Ý:\nNếu như bạn kích hoạt Tương Thích Mo-đun, thì không khuyến khích tăng giá trị của tùy chọn này vì nó sẽ dẫn đến thời gian khởi động bị tăng theo!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Theo Dõi Kết Nối",
     "Connection Retry": "Thử kết nối lại",
     "Default": "Mặc định",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Mở Mạng khi Khởi động",
     "Start Network on Wake": "Khởi động Mạng khi Thức",
-    "System DNS": "DNS hệ thống"
+    "System DNS": "DNS hệ thống",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "Lỗi kết nối AP",
