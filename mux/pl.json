@@ -2510,10 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Ustawia, ile powtórzeń ma wykonać skrypt połączenia sieciowego, zanim przestanie",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Dostosowuje maksymalną liczbę prób uruchomienia modułu sieciowego z włączoną kompatybilnością modułu. Zwiększ tę wartość, jeśli dalej nie możesz połączyć się z wi-fi.\n\nZwiększenie tej wartości może znacząco zwiększyć czas uruchomienia.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Dostosuj maksymalny czas oczekiwania na wyświetlenie interfejsu czekania na sieć.\n\nUWAGA:\nJeśli włączysz kompatybilność modułu, nie zaleca się zwiększania tej wartości, ponieważ może zwiększyć czas uruchamiania!",
-    "Automatic": "Automatic",
+    "Automatic": "Automatyczny",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
-    "Compatibility": "Compatibility",
-    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
+    "Compatibility": "Kompatybilność",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Kompatybilność działa z większością sprzętu Wi-Fi. Automatyczny zezwala na połączenie z sieciami, które wymagają ochrony ramki zarządzania, do których nie każdy sprzęt Wi-Fi może się podłączyć.\n\nMa zastosowanie dla każdej zapisanej sieci od następnego połączenia",
     "Connection Monitor": "Monitor połączeń",
     "Connection Retry": "Powtórzenie połączenia",
     "Default": "Domyślny",
@@ -2533,7 +2533,7 @@
     "Start Network on Boot": "Włącz sieć przy uruchomieniu",
     "Start Network on Wake": "Włącz sieć po przebudzeniu",
     "System DNS": "Systemowe DNS",
-    "Wi-Fi Mode": "Wi-Fi Mode"
+    "Wi-Fi Mode": "Tryb Wi-Fi"
   },
   "muxnetprofile": {
     "AP Connect Error": "Błąd połączenia AP",
