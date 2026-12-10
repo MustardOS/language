@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "ネットワーク接続スクリプトが、あきらめるまでに再試行する回数を調整します",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "モジュール互換性が有効な場合に、ネットワークモジュールの読み込みを試みる最大回数を調整します。それでも Wi-Fi に接続できない場合は、この設定を増やしてください。\n\nこの設定を増やすと、起動時間が大幅に長くなる場合があります。",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "ネットワークインターフェースが現れるまで待機する最大時間を調整します。\n\n警告：\nモジュール互換性を有効にしている場合、起動時間が長くなるため、この設定を増やすことはおすすめしません！",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare（1.1.1.1）",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "接続モニター",
     "Connection Retry": "接続の再試行",
     "Default": "デフォルト",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9（9.9.9.9）",
     "Start Network on Boot": "起動時にネットワークを開始",
     "Start Network on Wake": "復帰時にネットワークを開始",
-    "System DNS": "システム DNS"
+    "System DNS": "システム DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP 接続エラー",
