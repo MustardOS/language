@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Coigeartaíonn sé cé mhéad iarracht a dhéanann an script nasc líonra sula dtugann sé suas",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Coigeartaíonn sé seo an líon uasta iarrachtaí chun an modúl líonra a luchtú agus Comhoiriúnacht an Mhodúil cumasaithe. Méadaigh an socrú seo mura bhfuil tú fós in ann ceangal le wifi.\n\nD’fhéadfadh méadú suntasach a bheith ar amanna tosaithe trí an socrú seo a mhéadú.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Coigeartaíonn sé seo an t-uasmhéid ama a chaithfidh tú fanacht leis an gcomhéadan líonra a bheith le feiceáil.\n\nRABHADH:\nMura gcuireann tú Comhoiriúnacht Modúl ar siúl, moltar an socrú seo a mhéadú mar go méadóidh sé amanna tosaithe!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Monatóir Ceangail",
     "Connection Retry": "Ath-iarracht Ceangail",
     "Default": "Réamhshocrú",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Tosaigh Líonra ar Tosaithe",
     "Start Network on Wake": "Tosaigh Líonra ar Dhúiseacht",
-    "System DNS": "DNS an Chórais"
+    "System DNS": "DNS an Chórais",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "Earráid Ceangail AP",
