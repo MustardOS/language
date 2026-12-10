@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "ปรับจำนวนครั้งที่พยายามเชื่อมต่อก่อนจะยกเลิก",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "ปรับจำนวนครั้งสูงสุดในการพยายามโหลดโมดูลเครือข่าย เมื่อเปิดใช้งานโหมด \"Module Compatibility\" (ความเข้ากันได้ของโมดูล) ให้เพิ่มค่านี้หากคุณยังไม่สามารถเชื่อมต่อ Wi-Fi ได้\n\nการเพิ่มค่านี้อาจทำให้ระยะเวลาในการบูตเครื่องนานขึ้นอย่างเห็นได้ชัด",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "ปรับระยะเวลาสูงสุดในการรอให้อินเทอร์เฟซเครือข่ายปรากฏขึ้น\n\nคำเตือน:\nหากคุณเปิดใช้งาน Module Compatibility ไม่แนะนำให้เพิ่มค่านี้ เพราะจะทำให้ระยะเวลาในการบูตเครื่องนานขึ้น!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "ตัวตรวจสอบการเชื่อมต่อ",
     "Connection Retry": "ลองเชื่อมต่อใหม่",
     "Default": "Default",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "เริ่มเครือข่ายเมื่อเปิดเครื่อง",
     "Start Network on Wake": "เริ่มเครือข่ายเมื่อเครื่องตื่น",
-    "System DNS": "System DNS"
+    "System DNS": "System DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP Connect Error",
