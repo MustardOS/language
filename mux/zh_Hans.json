@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "调整网络连接脚本在放弃之前重试的次数",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "调整启用模块兼容性时加载网络模块的最大尝试次数。如果仍无法连接WiFi，请增加此设置。\n\n增加此设置可能会显著增加启动时间。",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "调整等待网络接口出现的最长时间。\n\n警告：\n如果启用了模块兼容性，不建议增加此设置，因为这会增加启动时间！",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "连接监控器",
     "Connection Retry": "连接重试",
     "Default": "默认",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "开机启动网络",
     "Start Network on Wake": "唤醒时启动网络",
-    "System DNS": "系统 DNS"
+    "System DNS": "系统 DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP 连接错误",
