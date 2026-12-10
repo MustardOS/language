@@ -2510,7 +2510,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Ajusta quantas tentativas o script de conexão de rede faz antes de desistir",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Ajusta a quantidade máxima de tentativas de carregamento do módulo de rede com a Compatibilidade de Módulos ativada. Aumente essa configuração se ainda não conseguir se conectar ao wi-fi.\n\nAlterar essa configuração pode aumentar significativamente os tempos de inicialização.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Ajusta o tempo máximo de espera para que a interface de rede apareça. \n\nAVISO:\nSe você habilitar a compatibilidade do módulo, não é aconselhável aumentar essa configuração, pois isso aumentará os tempos de inicialização!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Monitor de conexão",
     "Connection Retry": "Retentativa de conexão",
     "Default": "Padrão",
@@ -2529,7 +2532,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Ligar rede durante a inicialização",
     "Start Network on Wake": "Iniciar rede ao ligar",
-    "System DNS": "DNS do sistema"
+    "System DNS": "DNS do sistema",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "Erro ao conectar ao ponto de acesso",
