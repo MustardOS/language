@@ -1827,6 +1827,7 @@
     "Display": "显示",
     "Error exporting device details": "导出设备详情时出错",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.",
+    "Fan Speed": "Fan Speed",
     "Gateway": "网关",
     "Governor": "调度器",
     "Graphics": "Graphics",
@@ -1836,6 +1837,7 @@
     "Health": "健康度",
     "Hostname": "主机名",
     "Hour(s)": "Hour(s)",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "How fast the graphics chip is running right now.",
     "How long the device has been running since it was last started.": "设备自上次启动以来的运行时长。",
     "How long the device has run on battery since it was last unplugged.": "设备自上次拔掉电源以来使用电池运行的时长。",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "调整网络连接脚本在放弃之前重试的次数",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "调整启用模块兼容性时加载网络模块的最大尝试次数。如果仍无法连接WiFi，请增加此设置。\n\n增加此设置可能会显著增加启动时间。",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "调整等待网络接口出现的最长时间。\n\n警告：\n如果启用了模块兼容性，不建议增加此设置，因为这会增加启动时间！",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "连接监控器",
     "Connection Retry": "连接重试",
     "Default": "默认",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "开机启动网络",
     "Start Network on Wake": "唤醒时启动网络",
-    "System DNS": "系统 DNS"
+    "System DNS": "系统 DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP 连接错误",

@@ -1827,6 +1827,7 @@
     "Display": "Display",
     "Error exporting device details": "Erreur lors de l’exportation des détails de l’appareil",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Tout ce que MustardOS connaît de cet appareil, classé par sections. Gauche et droite pour passer de l’une à l’autre.",
+    "Fan Speed": "Fan Speed",
     "Gateway": "Gateway",
     "Governor": "Governor",
     "Graphics": "Graphics",
@@ -1836,6 +1837,7 @@
     "Health": "Health",
     "Hostname": "Hostname",
     "Hour(s)": "Hour(s)",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "How fast the graphics chip is running right now.",
     "How long the device has been running since it was last started.": "Tout ce que MustardOS connaît de cet appareil, classé par sections. Gauche et droite pour passer de l’une à l’autre.",
     "How long the device has run on battery since it was last unplugged.": "Durée de fonctionnement sur batterie depuis le dernier débranchement.",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Modifie le nombre de tentatives de connexion réseau effectuées par le script avant d'abandonner",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Ajuste le nombre maximal de tentatives de chargement du module réseau lorsque la compatibilité des modules est activée. Augmentez ce paramètre si vous ne parvenez toujours pas à vous connecter au Wi-Fi.\n\nL'augmentation de ce paramètre peut augmenter considérablement les temps de démarrage.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Ajuste le délai maximal d'attente avant l'affichage de l'interface réseau.\n\nAVERTISSEMENT :\nSi vous activez la compatibilité des modules, il est déconseillé d'augmenter ce paramètre, car cela augmenterait les temps de démarrage !",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Moniteur de connexion",
     "Connection Retry": "Nouvelle tentative de connexion",
     "Default": "Default",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Lancer le réseau au démarrage",
     "Start Network on Wake": "Activer le réseau à la sortie de veille",
-    "System DNS": "System DNS"
+    "System DNS": "System DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP Connect Error",

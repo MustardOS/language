@@ -1827,6 +1827,7 @@
     "Display": "Display",
     "Error exporting device details": "Error exporting device details",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them।",
+    "Fan Speed": "Fan Speed",
     "Gateway": "Gateway",
     "Governor": "Governor",
     "Graphics": "Graphics",
@@ -1836,6 +1837,7 @@
     "Health": "Health",
     "Hostname": "Hostname",
     "Hour(s)": "Hour(s)",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed।",
     "How fast the graphics chip is running right now.": "How fast the graphics chip is running right now।",
     "How long the device has been running since it was last started.": "How long the device has been running since it was last started।",
     "How long the device has run on battery since it was last unplugged.": "How long the device has run on battery since it was last unplugged।",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Adjusts how many retries the network connection script goes through before giving up",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly।",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Connection Monitor",
     "Connection Retry": "Connection Retry",
     "Default": "Default",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Start Network on Boot",
     "Start Network on Wake": "Start Network on Wake",
-    "System DNS": "System DNS"
+    "System DNS": "System DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP Connect Error",

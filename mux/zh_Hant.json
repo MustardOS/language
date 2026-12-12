@@ -1827,6 +1827,7 @@
     "Display": "顯示器",
     "Error exporting device details": "匯出裝置詳細資訊時發生錯誤",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "MustardOS 偵測到的所有裝置資訊，並已依類別分組。按左鍵或右鍵可切換分頁。",
+    "Fan Speed": "Fan Speed",
     "Gateway": "預設閘道",
     "Governor": "調頻器",
     "Graphics": "繪圖晶片",
@@ -1836,6 +1837,7 @@
     "Health": "健康度",
     "Hostname": "主機名稱",
     "Hour(s)": "小時",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "繪圖晶片目前的運作頻率。",
     "How long the device has been running since it was last started.": "裝置自上次開機以來的累計運作時間。",
     "How long the device has run on battery since it was last unplugged.": "裝置自上次拔除電源線後使用電池運作的時間。",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "調整網路連線腳本在放棄之前嘗試重試的次數",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "調整啟用模組相容性後載入網路模組的最大嘗試次數。如果您仍然無法連線到Wi-Fi，請增加此設定。\n\n增加此設定可能會顯著增加啟動時間。",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "調整等待網路介面出現的最長時間。\n\n警告：\n如果您啟用了模組相容性，則不建議增加此設置，因為這會增加啟動時間！",
+    "Automatic": "自動",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "相容性",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "「相容性」模式適用於大多數的 Wi-Fi 硬體。「自動」模式則額外支援需要「管理框架保護」的網路，部分 Wi-Fi 硬體可能無法連線至這類網路。\n\n此設定將於下次連線時套用至所有已儲存的網路",
     "Connection Monitor": "連接監測",
     "Connection Retry": "連線重試",
     "Default": "預設",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "開機時啟動網路",
     "Start Network on Wake": "喚醒時啟動網絡",
-    "System DNS": "系統 DNS"
+    "System DNS": "系統 DNS",
+    "Wi-Fi Mode": "Wi-Fi 模式"
   },
   "muxnetprofile": {
     "AP Connect Error": "基地台連線錯誤",

@@ -1827,6 +1827,7 @@
     "Display": "디스플레이",
     "Error exporting device details": "기기 상세 정보 내보내기 오류",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "MustardOS가 이 기기에 대해 알고 있는 모든 정보를 섹션별로 표시합니다. 왼쪽과 오른쪽으로 섹션 사이를 이동합니다.",
+    "Fan Speed": "Fan Speed",
     "Gateway": "게이트웨이",
     "Governor": "거버너",
     "Graphics": "그래픽",
@@ -1836,6 +1837,7 @@
     "Health": "배터리 상태",
     "Hostname": "호스트 이름",
     "Hour(s)": "시간",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "현재 그래픽 칩의 동작 속도입니다.",
     "How long the device has been running since it was last started.": "기기가 마지막으로 시작된 이후 실행된 시간입니다.",
     "How long the device has run on battery since it was last unplugged.": "기기가 마지막으로 전원에서 분리된 이후 배터리로 실행된 시간입니다.",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "네트워크 연결 스크립트가 포기하기 전에 재시도할 횟수를 조정합니다",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "모듈 호환성이 활성화된 상태에서 네트워크 모듈을 로드하는 최대 시도 횟수를 조정함. Wi-Fi에 계속 연결할 수 없으면 이 설정을 높이세요.\n\n이 설정을 높이면 부팅 시간이 크게 늘어날 수 있음.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "네트워크 인터페이스가 나타날 때까지 기다리는 최대 시간을 조정합니다.\n\n경고:\n모듈 호환성을 활성화한 경우 이 값을 높이면 부팅 시간이 길어지므로 늘리지 않는 것이 좋습니다!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "클라우드플레어 (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "연결 모니터",
     "Connection Retry": "연결 재시도",
     "Default": "기본값",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "쿼드9 (9.9.9.9)",
     "Start Network on Boot": "부팅시 네트워크 시작",
     "Start Network on Wake": "깨우기시 네트워크 시작",
-    "System DNS": "시스템 DNS"
+    "System DNS": "시스템 DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP 접속 오류",

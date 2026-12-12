@@ -1827,6 +1827,7 @@
     "Display": "Vise",
     "Error exporting device details": "Fejl ved eksport af enhedsoplysninger",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Alt MustardOS ved om denne enhed, grupperet i sektioner. Venstre og højre bevæger sig mellem dem.",
+    "Fan Speed": "Fan Speed",
     "Gateway": "Gateway",
     "Governor": "Guvernør",
     "Graphics": "Grafik",
@@ -1836,6 +1837,7 @@
     "Health": "Sundhed",
     "Hostname": "Værtsnavn",
     "Hour(s)": "Time(r)",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "Hvor hurtigt grafikchippen kører lige nu.",
     "How long the device has been running since it was last started.": "Hvor længe enheden har kørt siden den sidst blev startet.",
     "How long the device has run on battery since it was last unplugged.": "Hvor længe enheden har kørt på batteri, siden den sidst blev frakoblet.",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Justerer hvor mange gange scriptet for netværksforbindelse skal prøve at forbinde, før det giver op",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Justerer det maksimale antal forsøg på at indlæse netværksmodulet med modulkompatibilitet aktiveret. Øg denne indstilling, hvis du stadig ikke kan oprette forbindelse til Wi-Fi.\n\nAt øge denne indstilling kan øge opstartstiden betydeligt.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Justerer den maksimale ventetid inden for netværksgrænsefladen vises.\n\nADVARSEL:\nHvis du aktiverer modulkompatibilitet, anbefales det ikke at øge denne indstilling, da det vil forlænge opstartstiderne!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Forbindelsesovervågning",
     "Connection Retry": "Søg efter forbindelse igen",
     "Default": "Standard",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Start netværk ved opstart",
     "Start Network on Wake": "Start netværk ved opvågning",
-    "System DNS": "System-DNS"
+    "System DNS": "System-DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "AP-forbindelsesfejl",

@@ -1827,6 +1827,7 @@
     "Display": "Ekrano",
     "Error exporting device details": "Eraro dum eksporto de detaloj de la aparato",
     "Everything MustardOS knows about this device, grouped into sections. Left and Right move between them.": "Ĉio MustardOS scias pri ĉi tiu aparato, grupigita en sekciojn. Maldekstre kaj Dekstre moviĝas inter ili.",
+    "Fan Speed": "Fan Speed",
     "Gateway": "Enirejo",
     "Governor": "Regulilo",
     "Graphics": "Grafikoj",
@@ -1836,6 +1837,7 @@
     "Health": "Sano",
     "Hostname": "Gastnomo",
     "Hour(s)": "Horo(j)",
+    "How fast the cooling fan is spinning, as a share of its top speed.": "How fast the cooling fan is spinning, as a share of its top speed.",
     "How fast the graphics chip is running right now.": "Kiel rapide la grafika blato funkcias nun.",
     "How long the device has been running since it was last started.": "Kiom longe la aparato funkcias de kiam ĝi estis laste komencita.",
     "How long the device has run on battery since it was last unplugged.": "Kiom longe la aparato funkciis per baterio de kiam ĝi estis laste malkonektita.",
@@ -2510,7 +2512,10 @@
     "Adjusts how many retries the network connection script goes through before giving up": "Alĝustigas kiom da reprovoj la reta konekta skripto faras antaŭ rezigni",
     "Adjusts the maximum amount of attempts at loading the network module with Module Compatibility enabled. Increase this setting if you are still unable to connect to wifi.\n\nIncreasing this setting may increase boot times importantly.": "Agordas kiom da fojoj oni provas ŝargi la retmodulon kun Modula Kongrueco ebligita. Pliigu ĉi tiun valoron se vi ankoraŭ ne povas konektiĝi al Wi-Fi.\n\nTio povas konsiderinde plilongigi la starttempon.",
     "Adjusts the maximum amount of time waiting for the network interface to appear.\n\nWARNING:\nIf you enable Module Compatibility, it is not advisable to increase this setting as it will increase boot times!": "Agordas la maksimuman atendotempon por apero de la retinterfaco.\n\nAVERTO:\nSe vi ebligas Modulan Kongruecon, ne rekomendindas pliigi ĉi tiun valoron, ĉar tio plilongigos la starttempon!",
+    "Automatic": "Automatic",
     "Cloudflare (1.1.1.1)": "Cloudflare (1.1.1.1)",
+    "Compatibility": "Compatibility",
+    "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects": "Compatibility works with most Wi-Fi hardware. Automatic also allows networks that require management frame protection, which some Wi-Fi hardware cannot connect to.\n\nApplies to every saved network the next time it connects",
     "Connection Monitor": "Monitoro de konekto",
     "Connection Retry": "Reprovo de konekto",
     "Default": "Defaŭlta",
@@ -2529,7 +2534,8 @@
     "Quad9 (9.9.9.9)": "Quad9 (9.9.9.9)",
     "Start Network on Boot": "Startigi reton dum startigo",
     "Start Network on Wake": "Startigi reton ĉe vekiĝo",
-    "System DNS": "Sistema DNS"
+    "System DNS": "Sistema DNS",
+    "Wi-Fi Mode": "Wi-Fi Mode"
   },
   "muxnetprofile": {
     "AP Connect Error": "Eraro dum konekto al alirpunkto",
