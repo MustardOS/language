@@ -3449,7 +3449,6 @@
     "Needs Attention": "Potrzebuje uwagi",
     "Network Play": "Gra sieciowa",
     "Network Play disconnected": "Gra sieciowa rozłączona",
-    "Network Play disconnected after a repeated state mismatch": "Gra sieciowa rozłączona po kilkukrotnej niezgodności stanu",
     "Network Play encryption could not be initialised": "Nie można zainicjalizować szyfrowania gry sieciowej",
     "Network Play failed": "Błąd gry sieciowej",
     "Network Play host name saved": "Zapisano nazwę gospodarza gry sieciowej",

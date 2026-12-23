@@ -3449,7 +3449,6 @@
     "Needs Attention": "Needs Attention",
     "Network Play": "Network Play",
     "Network Play disconnected": "Network Play disconnected",
-    "Network Play disconnected after a repeated state mismatch": "Network Play disconnected after a repeated state mismatch",
     "Network Play encryption could not be initialised": "Network Play encryption could not be initialised",
     "Network Play failed": "Network Play failed",
     "Network Play host name saved": "Network Play host name saved",

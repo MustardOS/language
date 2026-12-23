@@ -3449,7 +3449,6 @@
     "Needs Attention": "Richiede Attenzione",
     "Network Play": "Gioco in Rete",
     "Network Play disconnected": "Gioco in Rete disconnesso",
-    "Network Play disconnected after a repeated state mismatch": "Gioco in Rete disconnesso dopo ripetute discrepanze di stato",
     "Network Play encryption could not be initialised": "Impossibile inizializzare la crittografia del Gioco in Rete",
     "Network Play failed": "Gioco in Rete non riuscito",
     "Network Play host name saved": "Nome host del Gioco in Rete salvato",

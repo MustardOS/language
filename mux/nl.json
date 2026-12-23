@@ -3449,7 +3449,6 @@
     "Needs Attention": "Aandacht vereist",
     "Network Play": "Netwerkspel",
     "Network Play disconnected": "Netwerkspelverbinding verbroken",
-    "Network Play disconnected after a repeated state mismatch": "Verbinding met netwerkspel verbroken na herhaaldelijke afwijking in spelstatus",
     "Network Play encryption could not be initialised": "Netwerkspelversleuteling kon niet worden geïnitialiseerd",
     "Network Play failed": "Netwerkspel mislukt",
     "Network Play host name saved": "Hostnaam voor netwerkspel opgeslagen",
