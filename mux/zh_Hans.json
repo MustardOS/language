@@ -3449,7 +3449,6 @@
     "Needs Attention": "Needs Attention",
     "Network Play": "联机游戏",
     "Network Play disconnected": "联机游戏已断开",
-    "Network Play disconnected after a repeated state mismatch": "因多次状态不匹配，联机游戏已断开",
     "Network Play encryption could not be initialised": "联机游戏加密无法初始化",
     "Network Play failed": "联机游戏失败",
     "Network Play host name saved": "联机游戏主机名称已保存",

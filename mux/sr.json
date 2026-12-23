@@ -3449,7 +3449,6 @@
     "Needs Attention": "Potrebna pažnja",
     "Network Play": "Mrežna igra",
     "Network Play disconnected": "Mrežna igra je prekinuta",
-    "Network Play disconnected after a repeated state mismatch": "Mrežna igra je prekinuta posle ponovljenog neslaganja stanja",
     "Network Play encryption could not be initialised": "Šifrovanje mrežne igre nije moguće pokrenuti",
     "Network Play failed": "Mrežna igra nije uspela",
     "Network Play host name saved": "Ime domaćina mrežne igre sačuvano",

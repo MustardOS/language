@@ -3449,7 +3449,6 @@
     "Needs Attention": "Kræver opmærksomhed",
     "Network Play": "Netværksspil",
     "Network Play disconnected": "Netværksafspilning afbrudt",
-    "Network Play disconnected after a repeated state mismatch": "Network Play blev afbrudt efter gentagen tilstandsfejl",
     "Network Play encryption could not be initialised": "Network Play-kryptering kunne ikke initialiseres",
     "Network Play failed": "Netværksafspilning mislykkedes",
     "Network Play host name saved": "Network Play-værtsnavn gemt",

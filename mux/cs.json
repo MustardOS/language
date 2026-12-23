@@ -3449,7 +3449,6 @@
     "Needs Attention": "Vyžaduje pozornost",
     "Network Play": "Síťové hraní",
     "Network Play disconnected": "Síťové hraní odpojeno",
-    "Network Play disconnected after a repeated state mismatch": "Síťové hraní odpojeno po opakované neshodě stavů",
     "Network Play encryption could not be initialised": "Šifrování síťového hraní se nepodařilo inicializovat",
     "Network Play failed": "Síťové hraní selhalo",
     "Network Play host name saved": "Název hostitele síťového hraní uložen",

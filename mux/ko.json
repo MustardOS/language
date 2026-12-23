@@ -3449,7 +3449,6 @@
     "Needs Attention": "확인 필요",
     "Network Play": "네트워크 플레이",
     "Network Play disconnected": "네트워크 플레이 연결 해제됨",
-    "Network Play disconnected after a repeated state mismatch": "상태 불일치가 반복되어 네트워크 플레이 연결이 해제됨",
     "Network Play encryption could not be initialised": "네트워크 플레이 암호화를 초기화할 수 없음",
     "Network Play failed": "네트워크 플레이 실패",
     "Network Play host name saved": "네트워크 플레이 호스트 이름 저장됨",

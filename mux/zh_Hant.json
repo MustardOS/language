@@ -3449,7 +3449,6 @@
     "Needs Attention": "需要注意",
     "Network Play": "網路連線對戰",
     "Network Play disconnected": "網路連線對戰已中斷連線",
-    "Network Play disconnected after a repeated state mismatch": "因遊戲狀態多次不同步，網路連線對戰已中斷連線",
     "Network Play encryption could not be initialised": "無法初始化網路連線對戰加密功能",
     "Network Play failed": "網路連線對戰失敗",
     "Network Play host name saved": "已儲存網路連線對戰主機名稱",
