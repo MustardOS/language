@@ -645,7 +645,6 @@
     "Moved": "Verschoben",
     "Moving…": "Wird verschoben…",
     "MustardOS Dashboard": "MustardOS Dashboard",
-    "MustardOS Device Dashboard": "MustardOS Device Dashboard",
     "MustardOS Device Link": "MustardOS Device Link",
     "MustardOS frontend": "MustardOS frontend",
     "MustardOS website": "MustardOS website",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "Active Traffic",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "Architektur",
     "Available": "Available",
     "Battery": "Battery",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "Aktivitätszähler",
-    "Additional Cores": "Additional Cores",
     "Always Off": "Always Off",
     "Always On": "Always On",
     "Android Debug Bridge": "Android Debug Bridge",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.",
     "Shutdown": "Ausschalten",
     "Shutdown + Sleep": "Ausschalten + Standby",

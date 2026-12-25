@@ -645,7 +645,6 @@
     "Moved": "이동됨",
     "Moving…": "이동 중…",
     "MustardOS Dashboard": "MustardOS Dashboard",
-    "MustardOS Device Dashboard": "MustardOS Device Dashboard",
     "MustardOS Device Link": "MustardOS Device Link",
     "MustardOS frontend": "MustardOS 프런트엔드",
     "MustardOS website": "MustardOS 웹사이트",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "현재 트래픽",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "아키텍쳐",
     "Available": "Available",
     "Battery": "배터리",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "활동 추적기",
-    "Additional Cores": "추가 코어",
     "Always Off": "Always Off",
     "Always On": "Always On",
     "Android Debug Bridge": "안드로이드 디버그 브릿지",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "설정 화면을 변경한 뒤 나갈 때 일반적으로 저장 여부를 묻지만, 이 옵션을 켜면 자동으로 저장합니다.\n\n빠르지만 실수로 변경한 내용도 확인 없이 저장됩니다.",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "코어가 하드웨어 렌더링을 사용할 때 Pickles 컬러 필터, 셰이더 및 색상 조정을 표시하고 적용합니다.\n\n추가 렌더링 부하로 성능이 낮아지거나 표시 문제가 생길 수 있습니다. 실험 목적이 아니라면 끄세요. 다음 콘텐츠 실행부터 적용됩니다.",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "유용한 기기 이름을 제공하지 않는 주변 블루투스 신호를 표시합니다.\n\n이 신호는 보통 하드웨어 주소로 표시됩니다. 검색 목록을 보기 쉽게 하려고 기본적으로 숨겨져 있으며, 특이한 장치를 진단하거나 페어링할 때만 켜세요.",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "코어 할당에 기본 시스템과 코어 외에 추가 시스템과 코어도 표시합니다.\n\n대부분의 사용자에게 적합한 항목만 짧게 보려면 끄세요. 추가 코어에 이미 할당된 콘텐츠는 이 설정과 관계없이 계속 작동합니다.",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "평소의 조용한 화면 대신 시작 및 종료 메시지를 스크롤해 표시합니다.\n\n부팅 문제를 추적할 때 유용합니다. 그 외에는 끄는 것이 좋습니다.",
     "Shutdown": "시스템 종료할 때",
     "Shutdown + Sleep": "시스템 종료할 때와 슬립시",

@@ -645,7 +645,6 @@
     "Moved": "已移動",
     "Moving…": "移動中…",
     "MustardOS Dashboard": "MustardOS 儀表板",
-    "MustardOS Device Dashboard": "MustardOS 裝置儀表板",
     "MustardOS Device Link": "MustardOS 裝置連線",
     "MustardOS frontend": "MustardOS 前端介面",
     "MustardOS website": "MustardOS 官方網站",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "目前流量",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "架構",
     "Available": "Available",
     "Battery": "電池",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "活動追蹤器",
-    "Additional Cores": "額外核心",
     "Always Off": "永遠關閉",
     "Always On": "永遠開啟",
     "Android Debug Bridge": "ADB安卓調試橋",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "在設定畫面修改參數後離開時，系統通常會詢問是否儲存；開啟此選項後則會直接自動儲存。\n\n熟悉各項設定後操作會更快捷，但也代表若不小心誤改設定，系統會不經詢問直接保留變更。",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "當模擬器核心使用硬體算繪時，仍顯示並套用 Pickles 的色彩濾鏡、著色器與色彩調整。\n\n這會增加額外的算繪運算負擔，可能導致效能下降或畫面顯示異常。除非您想測試效果，否則請保持關閉。變更將於下次啟動內容時生效。",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "顯示附近未提供有效裝置名稱的藍牙廣播訊號。\n\n這類訊號通常僅顯示硬體 MAC 位址，預設會隱藏以保持掃描清單整潔。僅在排查問題或配對特殊硬體設備時才需啟用。",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "在「核心指定」清單中一併顯示額外收錄的系統與核心。\n\n關閉此選項可讓清單更精簡，僅列出適合大多數人的常用核心。無論開啟或關閉，先前已指定使用額外核心的內容皆可正常執行。",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "在開機與關機時顯示捲動的系統日誌訊息，而非平時的靜態畫面。\n\n當開機發生異常、需要查看系統卡在哪個步驟時非常實用；平時建議保持關閉。",
     "Shutdown": "關機",
     "Shutdown + Sleep": "關機+休眠",

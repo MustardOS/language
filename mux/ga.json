@@ -645,7 +645,6 @@
     "Moved": "Moved",
     "Moving…": "Moving…",
     "MustardOS Dashboard": "MustardOS Dashboard",
-    "MustardOS Device Dashboard": "MustardOS Device Dashboard",
     "MustardOS Device Link": "MustardOS Device Link",
     "MustardOS frontend": "MustardOS frontend",
     "MustardOS website": "MustardOS website",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "Trácht Gníomhach",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "Ailtireacht",
     "Available": "Available",
     "Battery": "Ceallraí",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "Rianaitheoir Gníomhaíochta",
-    "Additional Cores": "Additional Cores",
     "Always Off": "Always Off",
     "Always On": "Always On",
     "Android Debug Bridge": "Droichead Dífhabhtaithe Android",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "De ghnáth, iarrann scáileáin socruithe an bhfuil tú chun sábháil nuair a fhágann tú agus athruithe ar feitheamh. Agus é seo ar siúl, sábhálann siad go simplí.\n\nNíos tapúla nuair a bhíonn a fhios agat conas é a dhéanamh, cé go gciallódh sé go gcoimeádtar athrú a dhéantar trí thimpiste gan iarraidh.",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "Taispeánann sé scagairí datha, scáthaitheoirí agus coigeartuithe datha Pickles agus cuireann sé i bhfeidhm iad nuair a úsáideann croí rindreáil crua-earraí.\n\nCuireann sé seo obair bhreise rindreála leis agus d’fhéadfadh sé feidhmíocht a laghdú nó fadhbanna taispeána a chruthú. Fág múchta é mura mian leat turgnamh a dhéanamh. Tiocfaidh sé i bhfeidhm ar an gcéad seoladh ábhair eile.",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "Taispeánann sé na teachtaireachtaí tosaithe agus múchta ag scrollú tharstu in ionad an scáileáin chiúin is gnách.\n\nÚsáideach nuair a bhíonn rud éigin ag dul amú ag an tosaithe agus is gá duit a fheiceáil cá stopann sé. Fág múchta é murach sin.",
     "Shutdown": "Múchadh",
     "Shutdown + Sleep": "Múchadh + Codladh",
