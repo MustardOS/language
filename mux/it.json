@@ -645,7 +645,6 @@
     "Moved": "Spostato",
     "Moving…": "Spostamento in corso…",
     "MustardOS Dashboard": "Dashboard MustardOS",
-    "MustardOS Device Dashboard": "Dashboard Dispositivo MustardOS",
     "MustardOS Device Link": "MustardOS Device Link",
     "MustardOS frontend": "Frontend MustardOS",
     "MustardOS website": "Sito web di MustardOS",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d di %d Disattivati",
     "Active Traffic": "Traffico Attivo",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applicazioni, programmi di terze parti, PortMaster, RetroArch, core aggiuntivi e set di cataloghi.",
     "Architecture": "Architettura",
     "Available": "Disponibile",
     "Battery": "Batteria",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "Monitoraggio Attività",
-    "Additional Cores": "Core Aggiuntivi",
     "Always Off": "Sempre Spento",
     "Always On": "Sempre Acceso",
     "Android Debug Bridge": "Android Debug Bridge",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "Normalmente, se esci dalle schermate delle impostazioni con modifiche in sospeso, ti viene chiesto se salvare. Con questa opzione attiva salvano e basta.\n\nÈ più rapido quando sai muoverti, ma significa che anche una modifica fatta per sbaglio viene mantenuta senza chiedere.",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "Mostra e applica filtri colore, shader e regolazioni del colore di Pickles quando un core usa il rendering hardware.\n\nAggiunge lavoro di rendering e può ridurre le prestazioni o causare problemi di visualizzazione. Lascialo disattivato a meno che tu non voglia sperimentare. Ha effetto dal prossimo avvio di un contenuto.",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "Mostra i segnali Bluetooth vicini che non forniscono un nome di dispositivo utile.\n\nDi solito appaiono come un indirizzo hardware e vengono nascosti per mantenere utile l'elenco della scansione. Abilitalo solo per diagnosticare problemi o associare hardware insolito.",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "Mostra in Assegnazione Core anche i sistemi e i core aggiuntivi, oltre a quelli principali.\n\nLascialo disattivato per un elenco più breve con le scelte adatte alla maggior parte delle persone. I contenuti già assegnati a un core aggiuntivo funzionano in ogni caso.",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "Mostra lo scorrimento dei messaggi di avvio e spegnimento invece della solita schermata silenziosa.\n\nUtile quando qualcosa va storto all'avvio e devi vedere dove si blocca. Altrimenti lascialo disattivato.",
     "Shutdown": "Spegnimento",
     "Shutdown + Sleep": "Spegnimento + Sospensione",

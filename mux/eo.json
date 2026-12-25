@@ -645,7 +645,6 @@
     "Moved": "Movita",
     "Moving…": "Movante…",
     "MustardOS Dashboard": "MustardOS Dashboard",
-    "MustardOS Device Dashboard": "MustardOS Device Dashboard",
     "MustardOS Device Link": "MustardOS Device Link",
     "MustardOS frontend": "Fasado de MustardOS",
     "MustardOS website": "Retejo de MustardOS",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "Aktiva trafiko",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "Arkitekturo",
     "Available": "Available",
     "Battery": "Baterio",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "Spurilo de aktiveco",
-    "Additional Cores": "Pliaj kernoj",
     "Always Off": "Always Off",
     "Always On": "Always On",
     "Android Debug Bridge": "Android Debug Bridge",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "Kutime, la agorda ekrano demandas ĉu konservi ŝanĝojn kiam vi foriras. Kun ĉi tiu opcio, la ŝanĝoj estas konservataj aŭtomate.\n\nTio estas pli rapida, sed ankaŭ konservas ŝanĝojn faritajn erare.",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "Montras kaj aplikas la kolorfiltrilojn, ombrigilojn kaj kolorĝustigojn de Pickles kiam kerno uzas aparataran bildigon.\n\nTio pliigas la bildigan laboron kaj povas malpliigi rendimenton aŭ kaŭzi ekranproblemojn. Lasu ĝin malŝaltita, krom se vi volas eksperimenti. La ŝanĝo efektiviĝas ĉe la sekva lanĉo de enhavo.",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "Montras proksimajn Bluetooth-elsendojn sen utila aparatnomo.\n\nIli kutime aperas kiel aparataraj adresoj kaj estas kaŝitaj por ke la skanlisto restu utila. Ebligu ĉi tion nur por diagnozi aŭ parigi nekutiman aparaton.",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "Montras ankaŭ la kromajn sistemojn kaj kernojn en Kerna asigno.\n\nLasu ĉi tion malŝaltita por vidi pli mallongan liston kun la elektoj taŭgaj por plej multaj uzantoj. Enhavo jam asignita al kroma kerno funkcios same, ĉu la opcio estas ŝaltita aŭ ne.",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "Montras ruliĝantajn mesaĝojn dum startigo kaj malŝalto, anstataŭ la kutima senmova ekrano.\n\nUtila kiam io misfunkcias dum startigo kaj vi bezonas vidi kie ĝi haltas. Alie, lasu ĉi tion malŝaltita.",
     "Shutdown": "Fermi",
     "Shutdown + Sleep": "Fermi + Dormi",

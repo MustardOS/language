@@ -645,7 +645,6 @@
     "Moved": "移動しました",
     "Moving…": "移動しています…",
     "MustardOS Dashboard": "MustardOS ダッシュボード",
-    "MustardOS Device Dashboard": "MustardOS デバイスダッシュボード",
     "MustardOS Device Link": "MustardOS デバイスリンク",
     "MustardOS frontend": "MustardOS フロントエンド",
     "MustardOS website": "MustardOS ウェブサイト",
@@ -1804,7 +1803,6 @@
   "muxdetail": {
     "%d of %d Off": "%d of %d Off",
     "Active Traffic": "通信中のトラフィック",
-    "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.": "Applications, third-party programs, PortMaster, RetroArch, extra cores and catalogue sets.",
     "Architecture": "アーキテクチャ",
     "Available": "Available",
     "Battery": "バッテリー",
@@ -4413,7 +4411,6 @@
   },
   "muxtweakadv": {
     "Activity Tracker": "アクティビティトラッカー",
-    "Additional Cores": "追加コア",
     "Always Off": "Always Off",
     "Always On": "Always On",
     "Android Debug Bridge": "Android Debug Bridge（ADB）",
@@ -4498,7 +4495,6 @@
     "Settings screens normally ask whether to save when you leave with changes pending. With this on they simply save.\n\nQuicker once you know your way around, though it does mean a change made by accident is kept without asking.": "設定画面は、保留中の変更がある状態で終了するとき、通常、保存するかどうかを確認します。これをオンにすると、そのまま保存されます。\n\n慣れると速くなりますが、誤って行った変更も、確認なしに保持されます。",
     "Shows and applies Pickles colour filters, shaders and colour adjustments when a core uses hardware rendering.\n\nThis adds extra rendering work and may reduce performance or cause display issues. Leave it off unless you want to experiment. Takes effect on the next content launch.": "コアがハードウェアレンダリングを使用している場合に、Pickles のカラーフィルター、シェーダー、色調整を表示・適用します。\n\n追加の描画処理が発生し、パフォーマンスが低下したり、表示の問題が起きたりする場合があります。試してみたい場合以外は、オフのままにしてください。次回のコンテンツ起動時に有効になります。",
     "Shows nearby Bluetooth broadcasts that do not provide a useful device name.\n\nThese normally appear as a hardware address and are hidden to keep the scan list useful. Enable this only when diagnosing or pairing unusual hardware.": "有用なデバイス名を提供しない、近くの Bluetooth ブロードキャストを表示します。\n\nこれらは通常、ハードウェアアドレスとして表示され、スキャンリストを使いやすく保つために隠されています。診断時や、変わったハードウェアのペアリング時にのみ有効にしてください。",
-    "Shows the extra systems and cores in Core Assignment as well as the main ones.\n\nLeave this off for a shorter list of the choices that suit most people. Content already assigned to an extra core keeps working either way.": "コアの割り当てで、主要なシステムやコアに加えて、追加のシステムやコアも表示します。\n\nほとんどの人に合う選択肢だけの短いリストにしたい場合は、オフのままにしてください。追加のコアにすでに割り当てられているコンテンツは、どちらの設定でも動作し続けます。",
     "Shows the startup and shutdown messages scrolling past instead of the usual quiet screen.\n\nUseful when something is going wrong at boot and you need to see where it stops. Leave it off otherwise.": "通常の静かな画面の代わりに、起動時とシャットダウン時のメッセージをスクロール表示します。\n\n起動時に何か問題が起きて、どこで止まるかを確認したいときに便利です。そうでなければ、オフのままにしてください。",
     "Shutdown": "終了時",
     "Shutdown + Sleep": "終了時 + スリープ時",
