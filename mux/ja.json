@@ -2,7 +2,6 @@
   "generic": {
     "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.": "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.",
     "%s stopped unexpectedly.": "%s stopped unexpectedly.",
-    "%s stopped while %s was open.": "%s stopped while %s was open.",
     "A file could not be read. The card may be loose or failing.": "A file could not be read. The card may be loose or failing.",
     "Add": "追加する",
     "Added to collection": "コレクションに追加しました",
@@ -3802,7 +3801,6 @@
     "Whether shimmer reduction and anti-flicker are switched on, and how much memory anti-flicker is using.\n\nNeither is available while a game is drawing through the graphics chip itself.": "ちらつき低減とフリッカー防止がオンになっているかどうかと、フリッカー防止が使用しているメモリの量。\n\nゲームがグラフィックチップで直接描画している間は、どちらも利用できません。",
     "Whether the device buzzes when a game asks it to, on devices that can.\n\nNot all content or emulators support this...": "ゲームが要求したときにデバイスを振動させるかどうか（対応するデバイスのみ）。\n\nすべてのコンテンツやエミュレーターが対応しているわけではありません...",
     "Whether the edges darken towards black or wash out towards white.": "端に向かって黒く暗くなるか、白く薄くなるか。",
-    "Whether the game is drawn using your device's graphics chip or worked out step by step instead.\n\nOnly appears for games that can use both, and the change takes effect after you restart the game.": "ゲームを、デバイスのグラフィックチップで描画するか、段階的に計算して描画するか。\n\n両方に対応するゲームでのみ表示され、変更はゲームを再起動した後に反映されます。",
     "Whether the picture is being scaled by a whole number, and by how much.\n\nWhole-number scaling keeps every pixel the same size as its neighbours.": "映像が整数倍でスケーリングされているかどうかと、その倍率。\n\n整数倍のスケーリングでは、すべてのピクセルが隣のピクセルと同じサイズに保たれます。",
     "Which built-in pattern to use, such as a fine checkerboard, diagonal lines, dots, or plain horizontal or vertical lines, each in a choice of thicknesses.\n\nOnly shown when Overlay is set to Pattern.": "使用する内蔵パターン（細かい市松模様、斜線、ドット、通常の横線や縦線。それぞれ太さを選べます）。\n\nオーバーレイが「パターン」に設定されている場合にのみ表示されます。",
     "Which controller this player uses.\n\nAuto lets MustardOS choose, or pick a particular connected controller by name, or None to leave this player out.\n\nKetchup Deck instead hands this port over to help another player. It stops being a player of its own and its buttons, rapid-fire and macros are added to whoever it helps, who keeps full use of their own controller. The row then names that controller with a (KD) marker after it, and picking a controller before switching to Ketchup Deck keeps that one. Port 1 always stays a player.": "このプレイヤーが使用するコントローラー。\n\n「自動」は MustardOS が選び、接続中のコントローラーを名前で選ぶことも、「なし」でこのプレイヤーを除外することもできます。\n\n「Ketchup Deck」は、このポートを別のプレイヤーの補助に回します。独立したプレイヤーではなくなり、そのボタン、連射、マクロは補助対象のプレイヤーに加算されます。そのプレイヤーは自身のコントローラーを引き続き完全に使用できます。この行には、コントローラー名の後に（KD） の印が付き、Ketchup Deck に切り替える前にコントローラーを選んでおくと、それが維持されます。ポート 1 は常にプレイヤーのままです。",

@@ -2,7 +2,6 @@
   "generic": {
     "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.": "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.",
     "%s stopped unexpectedly.": "%s stopped unexpectedly.",
-    "%s stopped while %s was open.": "%s stopped while %s was open.",
     "A file could not be read. The card may be loose or failing.": "A file could not be read. The card may be loose or failing.",
     "Add": "추가",
     "Added to collection": "컬렉션에 추가됨",
@@ -3802,7 +3801,6 @@
     "Whether shimmer reduction and anti-flicker are switched on, and how much memory anti-flicker is using.\n\nNeither is available while a game is drawing through the graphics chip itself.": "깜박임 감소와 안티 플리커의 사용 여부, 안티 플리커가 사용하는 메모리 양을 표시합니다.\n\n게임이 그래픽 칩으로 직접 그리는 동안에는 둘 다 사용할 수 없습니다.",
     "Whether the device buzzes when a game asks it to, on devices that can.\n\nNot all content or emulators support this...": "지원되는 기기에서 게임이 요청할 때 진동할지 설정합니다.\n\n모든 콘텐츠나 에뮬레이터가 이 기능을 지원하는 것은 아닙니다...",
     "Whether the edges darken towards black or wash out towards white.": "가장자리가 검게 어두워질지 흰색으로 밝아질지 설정합니다.",
-    "Whether the game is drawn using your device's graphics chip or worked out step by step instead.\n\nOnly appears for games that can use both, and the change takes effect after you restart the game.": "게임 화면을 기기의 그래픽 칩으로 그릴지 소프트웨어 방식으로 처리할지 설정합니다.\n\n두 방식을 모두 지원하는 게임에서만 표시되며 게임을 재시작한 뒤 적용됩니다.",
     "Whether the picture is being scaled by a whole number, and by how much.\n\nWhole-number scaling keeps every pixel the same size as its neighbours.": "화면을 정수 배율로 확대하는지와 배율을 표시합니다.\n\n정수 배율을 사용하면 모든 픽셀이 같은 크기로 표시됩니다.",
     "Which built-in pattern to use, such as a fine checkerboard, diagonal lines, dots, or plain horizontal or vertical lines, each in a choice of thicknesses.\n\nOnly shown when Overlay is set to Pattern.": "미세한 체크무늬, 대각선, 점, 가로선 또는 세로선 등 사용할 내장 패턴과 두께를 선택합니다.\n\n오버레이가 패턴으로 설정된 경우에만 표시됩니다.",
     "Which controller this player uses.\n\nAuto lets MustardOS choose, or pick a particular connected controller by name, or None to leave this player out.\n\nKetchup Deck instead hands this port over to help another player. It stops being a player of its own and its buttons, rapid-fire and macros are added to whoever it helps, who keeps full use of their own controller. The row then names that controller with a (KD) marker after it, and picking a controller before switching to Ketchup Deck keeps that one. Port 1 always stays a player.": "이 플레이어가 사용할 컨트롤러를 선택합니다.\n\n자동은 MustardOS가 선택하고, 연결된 특정 컨트롤러를 이름으로 선택하거나 없음으로 이 플레이어를 제외할 수 있습니다.\n\nKetchup Deck은 이 포트를 다른 플레이어를 돕는 덱으로 전환합니다. 독립 플레이어가 아니게 되며 버튼, 연사 및 매크로 입력이 도움을 받는 플레이어에게 추가됩니다. 해당 플레이어는 자신의 컨트롤러도 계속 사용할 수 있습니다. 행에는 해당 컨트롤러 이름 뒤에 (KD)가 표시되며 Ketchup Deck으로 전환하기 전에 선택한 컨트롤러는 유지됩니다. 포트 1은 항상 플레이어로 남습니다.",

@@ -2,7 +2,6 @@
   "generic": {
     "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.": "%s has %s free, below the limit of %s.\n\nMove or delete some files to make room. Content may crash or lose saves when the storage is full.",
     "%s stopped unexpectedly.": "%s stopped unexpectedly.",
-    "%s stopped while %s was open.": "%s stopped while %s was open.",
     "A file could not be read. The card may be loose or failing.": "A file could not be read. The card may be loose or failing.",
     "Add": "新增",
     "Added to collection": "Added to collection",
@@ -3802,7 +3801,6 @@
     "Whether shimmer reduction and anti-flicker are switched on, and how much memory anti-flicker is using.\n\nNeither is available while a game is drawing through the graphics chip itself.": "顯示閃爍波紋修正與抗閃爍功能是否已開啟，以及抗閃爍功能目前佔用的記憶體容量。\n\n當遊戲直接透過繪圖晶片進行硬體算繪時，這兩項功能皆無法使用。",
     "Whether the device buzzes when a game asks it to, on devices that can.\n\nNot all content or emulators support this...": "在具備震動馬達的裝置上，當遊戲發出震動指令時是否產生震動。\n\n並非所有遊戲內容或模擬器都支援此功能……",
     "Whether the edges darken towards black or wash out towards white.": "決定畫面邊緣的暗角是向純黑變暗，還是向純白淡出。",
-    "Whether the game is drawn using your device's graphics chip or worked out step by step instead.\n\nOnly appears for games that can use both, and the change takes effect after you restart the game.": "決定遊戲是由裝置的繪圖晶片進行硬體加速繪製，或是由處理器逐步進行軟體運算。\n\n僅在同時支援兩種方式的遊戲中顯示，變更後需重新啟動遊戲才會生效。",
     "Whether the picture is being scaled by a whole number, and by how much.\n\nWhole-number scaling keeps every pixel the same size as its neighbours.": "顯示畫面目前是否採用整數倍縮放以及縮放倍率。\n\n整數倍縮放可確保每個像素都與相鄰像素保持完全相同的大小。",
     "Which built-in pattern to use, such as a fine checkerboard, diagonal lines, dots, or plain horizontal or vertical lines, each in a choice of thicknesses.\n\nOnly shown when Overlay is set to Pattern.": "選擇要套用的內建紋理圖樣，例如細緻棋盤格、斜線、點陣，或是純水平與垂直線條，每種皆提供不同粗細可選。\n\n僅在「覆蓋圖層」設為「紋理圖樣」時顯示。",
     "Which controller this player uses.\n\nAuto lets MustardOS choose, or pick a particular connected controller by name, or None to leave this player out.\n\nKetchup Deck instead hands this port over to help another player. It stops being a player of its own and its buttons, rapid-fire and macros are added to whoever it helps, who keeps full use of their own controller. The row then names that controller with a (KD) marker after it, and picking a controller before switching to Ketchup Deck keeps that one. Port 1 always stays a player.": "選擇此玩家使用的控制器。\n\n「自動」交由 MustardOS 自動分配，您也可以依名稱指定特定已連接的控制器，或設為「無」以停用此玩家欄位。\n\n選擇「Ketchup Deck」則會將此連接埠轉為輔助另一位玩家的擴充面板：它將不再作為獨立玩家，其按鍵、連發與巨集輸入都會疊加到受輔助的玩家身上，同時該玩家仍可正常使用自己的主控制器。設定後該列控制器名稱後方會加上 (KD) 標記；若在切換為 Ketchup Deck 前先選好控制器，系統會保留該控制器設定。連接埠 1 永遠保持為獨立玩家。",
